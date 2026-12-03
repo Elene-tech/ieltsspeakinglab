@@ -4560,6 +4560,482 @@ ex:[
 ]
 });
 
+window.SP=window.SP||{topics:[]};
+window.SP.topics.push({
+id:'public',nav:'Public Places & City Life',icon:'🏙️',hue:'aqua',
+blurb:`Parks, libraries, squares and stations: the shared spaces where city life happens.`,
+p1:[
+{q:`What is your favourite public place in your town or city?`,
+ ideas:[`Name it`,`What it is like`,`Why you go there`],
+ model:[`A small park near the river, with old chestnut trees and a few wooden benches.`,`It's never too crowded, and on weekdays you can hear nothing but birds.`,`I go there when I need to think or just to <mark>get away from</mark> the noise.`]},
+{q:`Do you ever use public libraries?`,
+ ideas:[`Yes or no`,`What for`,`What you like or dislike`],
+ model:[`Yes, but more as a place to work than to borrow books.`,`It's quiet, warm and free, and surrounded by people who are concentrating, which is motivating.`,`I think libraries are one of the best ideas a city ever had.`]},
+{q:`Do you like crowded places?`,
+ ideas:[`Your reaction`,`When it is fine`,`When it is not`],
+ model:[`Only when there's a reason for the crowd, such as a concert or a festival.`,`A packed shopping centre on a Saturday makes me feel anxious and exhausted.`,`I'd rather go early and leave before the rush.`]},
+{q:`How do you usually get around the city?`,
+ ideas:[`Your main way`,`Advantages`,`Problems`],
+ model:[`Mostly on foot and by tram.`,`Walking lets me notice small things, like a new café or a mural, and the tram is faster than a car in the centre.`,`The only problem is overcrowding during rush hour.`]},
+{q:`Is there a public place that you think is dirty or unsafe?`,
+ ideas:[`Describe it`,`Why`,`What could improve it`],
+ model:[`The underpass near the main station.`,`It's badly lit and always smells unpleasant, so people hurry through it.`,`Better lighting and regular cleaning would make a huge difference.`]},
+{q:`Do you like spending time in cafés or other places where you can sit for hours?`,
+ ideas:[`Yes or no`,`What you do there`,`What makes a place good`],
+ model:[`Yes, with a notebook and a pot of tea.`,`I like places where nobody hurries you, with soft music and a bit of <mark>atmosphere</mark>.`,`A café with good light and comfortable chairs is a second office for me.`]},
+{q:`What public place does your town need that it doesn't have?`,
+ ideas:[`One specific idea`,`Who would use it`,`Why it is missing`],
+ model:[`A covered market with food stalls and seating.`,`Elderly people, families and students would all use it, and it'd keep money in the local economy.`,`I think it's missing mainly because land in the centre is too expensive.`]}
+],
+p2:{
+ cue:`Describe a public place where you like to spend time.`,
+ say:[`where it is and what it looks like`,`what you do there`,`who else goes there`,`and explain why you like it.`],
+ follow:`Why are public places important for a community?`,
+ model:[
+ `I'd like to describe the reading room of my city's main library, a place that I've been visiting for about ten years. It's in a grand old building with high windows, and you reach it by a wide stone staircase.`,
+ `Inside, there are long wooden tables with green lamps, and the only sound is the turning of pages. I usually go there on Saturday mornings with my laptop and a flask of tea. Around me there are students preparing for exams, retired people reading newspapers and the occasional writer with a notebook. Nobody talks, nobody asks you to buy anything, and the whole room seems to work as one quiet team. The staff are friendly and always willing to recommend something to read.`,
+ `I remember one winter afternoon when it was snowing heavily outside and the lamps came on early. I looked up and realised that all thirty people in the room were absorbed in their own worlds. It felt like a small, peaceful island in the middle of a noisy city.`,
+ `I like this place because it's a <mark>public space</mark> that doesn't ask anything of you; you can stay for hours without spending a cent. It's a good example of a <mark>gathering place</mark> where very different people share the same calm, and I think that every city should protect such places, because they're more valuable than they appear.`],
+ tip:`Choose a place that you can describe with the senses. The Scene says where it is and what it looks like; the Details cover what you do and who else is there; the Moment is one vivid afternoon; the Reflection says why this kind of place matters.`
+},
+p3:[
+{kind:`Explain`,q:`Why are parks and squares important for the people of a city?`,
+ think:[`Health and relaxation`,`Meeting people`,`Quality of city life`],
+ model:[`They fulfil several needs at once.`,`Green spaces give people a place to walk, exercise and breathe away from traffic, which is good for both health and mood.`,`Squares and parks are also where strangers meet, children play and community events happen.`,`Without them, a city becomes just a set of buildings to pass through.`]},
+{kind:`Evaluate`,q:`Are shopping centres replacing traditional public spaces such as squares and markets?`,
+ think:[`Weather and convenience`,`Commercial pressure`,`Real community life`],
+ model:[`To some extent, yes.`,`Shopping centres are warm, safe and convenient, so many people prefer to spend their free time there.`,`The disadvantage is that they are private, and you're expected to buy something, which isn't true of a square or a park.`,`Cities need both, but they should make sure that open public spaces stay attractive.`]},
+{kind:`Opinion`,q:`Should city centres be closed to cars?`,
+ think:[`Pollution and noise`,`Access for people with disabilities`,`Shops and businesses`],
+ model:[`I think they should be, at least partly.`,`Without cars, the air is cleaner and the streets are safer, and people can use the space for cafés and walking.`,`However, disabled and elderly people still need access, and shops need deliveries, so there must be exceptions.`,`Cities that have tried it often report busier, happier centres.`]},
+{kind:`Predict`,q:`How will public spaces in cities change in the next few decades?`,
+ think:[`Green areas`,`Technology`,`Flexible use of space`],
+ model:[`I expect them to become greener and more flexible.`,`There'll be more trees, shade and water to cope with hotter summers, and squares may be used for markets by day and for events at night.`,`Technology, such as free Wi-Fi and smart lighting, will make them safer and more useful.`,`The main challenge will be keeping them open to everyone, not only to those who can pay.`]}
+],
+vocab:[
+{w:`a public space`,pos:`noun phrase`,uk:`громадський простір`,def:`an area open to everyone`,eg:`Parks are important public spaces.`},
+{w:`a gathering place`,pos:`noun phrase`,uk:`місце зустрічей`,def:`a place where people come together`,eg:`The square is a popular gathering place.`},
+{w:`a pedestrian zone`,pos:`noun phrase`,uk:`пішохідна зона`,def:`a street or area closed to traffic`,eg:`The old town is a pedestrian zone.`},
+{w:`bustling`,pos:`adjective`,uk:`жвавий, галасливий`,def:`full of busy activity`,eg:`The market was bustling on Saturday.`},
+{w:`run-down`,pos:`adjective`,uk:`занедбаний`,def:`in poor condition because of neglect`,eg:`The station looked run-down.`},
+{w:`well-maintained`,pos:`adjective`,uk:`доглянутий`,def:`kept in good condition`,eg:`The park is clean and well-maintained.`},
+{w:`vandalism`,pos:`noun`,uk:`вандалізм`,def:`deliberate damage to public property`,eg:`Vandalism is a problem in the underpass.`},
+{w:`amenities`,pos:`noun`,uk:`зручності, об'єкти інфраструктури`,def:`useful facilities such as shops, parks and toilets`,eg:`The district has plenty of amenities.`},
+{w:`urban planning`,pos:`noun phrase`,uk:`містобудування`,def:`designing how a town develops`,eg:`Good urban planning puts parks near homes.`},
+{w:`a hangout`,pos:`noun`,uk:`місце, де люди люблять збиратися`,def:`a place where you spend time with friends`,eg:`The café is a student hangout.`},
+{w:`overcrowded`,pos:`adjective`,uk:`переповнений`,def:`with too many people`,eg:`The trams are overcrowded at 8 a.m.`},
+{w:`a peaceful retreat`,pos:`noun phrase`,uk:`тихий куточок`,def:`a quiet place to escape from stress`,eg:`The garden is a peaceful retreat in the city.`}
+],
+ex:[
+{kind:`gap`,tag:`Gap-fill`,title:`Complete the sentences`,instr:`Use the words in the box. Each word is used once.`,
+ bank:[`space`,`gathering`,`pedestrian`,`bustling`,`run-down`,`maintained`,`vandalism`,`amenities`,`planning`,`overcrowded`],
+ items:[
+ {q:`Parks are valuable public ___ in a big city.`,a:[`space`],why:`<i>A public space</i>.`},
+ {q:`The main square is a popular ___ place for locals.`,a:[`gathering`],why:`<i>A gathering place</i>.`},
+ {q:`The old town centre is a ___ zone, so there are no cars.`,a:[`pedestrian`],why:`<i>Pedestrian zone</i>.`},
+ {q:`The market was ___ with shoppers on Saturday.`,a:[`bustling`],why:`<i>Bustling</i> = full of activity.`},
+ {q:`The old bus station looks rather ___ and dirty.`,a:[`run-down`],why:`<i>Run-down</i> = badly neglected.`},
+ {q:`The park is clean and well-___.`,a:[`maintained`],why:`<i>Well-maintained</i> = kept in good order.`},
+ {q:`___ in the underpass is a constant problem.`,a:[`vandalism`],why:`<i>Vandalism</i> = deliberate damage.`},
+ {q:`The district has a lot of ___, including a library and a pool.`,a:[`amenities`],why:`<i>Amenities</i> = useful facilities.`},
+ {q:`Good urban ___ puts green areas near homes.`,a:[`planning`],why:`<i>Urban planning</i>.`},
+ {q:`The trams are completely ___ at rush hour.`,a:[`overcrowded`],why:`<i>Overcrowded</i> = too many people.`}
+ ]},
+{kind:`mcq`,tag:`Meaning`,title:`Choose the best answer`,
+ items:[
+ {q:`<b>"Run-down"</b> describes a place that is…`,o:[`in poor condition`,`very modern`,`very busy`,`on a hill`],a:0,why:`Neglected.`},
+ {q:`<b>"Bustling"</b> means…`,o:[`full of lively activity`,`empty and quiet`,`dirty`,`closed`],a:0,why:`Busy and lively.`},
+ {q:`Which sentence is correct?`,o:[`The district has plenty of amenities.`,`The district has plenty of amenity.`,`The district have plenty amenities.`,`The district has a plenty amenities.`],a:0,why:`<i>Amenities</i> is plural.`},
+ {q:`<b>"A pedestrian zone"</b> is…`,o:[`an area closed to traffic`,`a road for lorries`,`a car park`,`a bus lane`],a:0,why:`For walkers only.`},
+ {q:`<b>"Vandalism"</b> means…`,o:[`deliberate damage to public property`,`a type of art`,`a city festival`,`a building style`],a:0,why:`Destroying things on purpose.`},
+ {q:`Which is the best Part 1 answer to <i>"Do you like crowded places?"</i>`,o:[`Only when there's a reason for the crowd, such as a concert. A packed shopping centre on a Saturday makes me feel exhausted, so I go early.`,`No.`,`Crowded places have many people.`,`Sometimes places are crowded.`],a:0,why:`Position, contrast and solution.`}
+ ]},
+{kind:`match`,tag:`Collocations`,title:`Match the beginnings to the endings`,instr:`Choose the word that completes each expression.`,
+ items:[
+ [`public …`,`transport`,`<i>Public transport</i> = buses, trams, trains.`],
+ [`a city …`,`centre`,`<i>The city centre</i> = the middle of town.`],
+ [`a green …`,`area`,`<i>A green area</i> = a place with grass and trees.`],
+ [`a rush …`,`hour`,`<i>Rush hour</i> = the busiest travel time.`],
+ [`a street …`,`market`,`<i>A street market</i> = stalls in the open air.`],
+ [`a traffic …`,`jam`,`<i>A traffic jam</i> = cars standing still.`],
+ [`a public …`,`library`,`<i>A public library</i> = a free lending library.`],
+ [`urban …`,`regeneration`,`<i>Urban regeneration</i> = renewing an old district.`]
+ ]},
+{kind:`label`,tag:`Structure`,title:`Name each part of the answer`,instr:`Question: "Should cities invest more in parks than in new shopping centres?" The sentences are mixed up. Choose the role of each sentence.`,
+ labels:[`Opinion`,`Reason`,`Example`,`Other side`],
+ items:[
+ {s:`I think parks should come first.`,a:0,why:`A clear position.`},
+ {s:`They are free for everyone and improve both health and the mood of the city.`,a:1,why:`The reason.`},
+ {s:`In my town the old factory area was turned into a park, and now it's full of families every weekend.`,a:2,why:`A concrete example.`},
+ {s:`Of course, shopping centres create jobs, so a balance between the two is sensible.`,a:3,why:`The counter-view.`}
+ ]},
+{kind:`rw`,tag:`Upgrade`,title:`Make the sentence Band 7`,instr:`Rewrite each plain sentence using a topic expression. Then compare with the model versions.`,
+ items:[
+ {q:`The square is a place where everybody meets.`,models:[`The square is a popular gathering place.`,`It's the main gathering place for local people.`],check:`Did you use <i>gathering place</i>?`},
+ {q:`The market was full of noise and people.`,models:[`The market was bustling.`,`The market was bustling with life.`],check:`Did you use <i>bustling</i>?`},
+ {q:`The station looks old and neglected.`,models:[`The station looks run-down.`,`The whole area looks run-down.`],check:`Did you use <i>run-down</i>?`},
+ {q:`The garden is a quiet place where I can escape stress.`,models:[`The garden is a peaceful retreat.`,`It's my peaceful retreat in the city.`],check:`Did you use <i>peaceful retreat</i>?`}
+ ]}
+]
+});
+
+window.SP=window.SP||{topics:[]};
+window.SP.topics.push({
+id:'friends',nav:'Friends & Relationships',icon:'🤍',hue:'gold',
+blurb:`Making and keeping friends, family ties, conflicts and what makes relationships last.`,
+p1:[
+{q:`Do you have many friends or just a few close ones?`,
+ ideas:[`Your answer`,`Why`,`The difference between them`],
+ model:[`Just a few close ones, and I'm happy about that.`,`I have many <mark>acquaintances</mark>, but only a handful of people whom I'd call at three in the morning.`,`I think quality matters much more than quantity in friendship.`]},
+{q:`How did you meet your best friend?`,
+ ideas:[`Where and when`,`First impression`,`What made you close`],
+ model:[`At university, in a queue for exams.`,`We started talking because we were both panicking, and we've been friends for fifteen years.`,`I think shared stress is a surprisingly fast way to make a friend.`]},
+{q:`Do you keep in touch with friends from your school days?`,
+ ideas:[`Yes or no`,`How`,`Why or why not`],
+ model:[`With two or three of them.`,`We don't talk every week, but when we meet, it feels as if no time has passed.`,`The others I've <mark>lost touch</mark> with, which is a pity, but it's natural when lives go in different directions.`]},
+{q:`What do you usually do together with your friends?`,
+ ideas:[`Activities`,`Where`,`What matters most`],
+ model:[`Usually something simple: long walks, cooking dinner or sitting in a café.`,`We rarely do anything special; the conversation is the activity.`,`Honestly, I'd choose a long chat over any entertainment.`]},
+{q:`What qualities do you value most in a friend?`,
+ ideas:[`Two or three qualities`,`Why`,`An example`],
+ model:[`Honesty and reliability.`,`I want someone who tells me the truth kindly and who actually turns up when they say they will.`,`A sense of humour is the third thing, because life is easier with someone who makes you laugh.`]},
+{q:`Do you think it's possible to have a real friendship online?`,
+ ideas:[`Your view`,`Advantages`,`Limits`],
+ model:[`Yes, up to a point.`,`I've got a friend whom I've never met, but we've talked for years, and she knows me better than some neighbours do.`,`Still, nothing replaces sitting in the same room.`]},
+{q:`Have you ever had an argument with a friend? How did you resolve it?`,
+ ideas:[`What it was about`,`What happened`,`The outcome`],
+ model:[`Yes, once over something silly, and we didn't speak for a month.`,`Eventually I sent a short message saying I missed her, and we both apologised.`,`I learned that pride is a poor reason to <mark>fall out</mark> with someone.`]}
+],
+p2:{
+ cue:`Describe a friend you have known for a long time.`,
+ say:[`who this person is and how you met`,`what you do together`,`what kind of person he or she is`,`and explain why this friendship is important to you.`],
+ follow:`Why do some friendships last for many years, while others end quickly?`,
+ model:[
+ `I'd like to describe my friend Marta, whom I've known for about twenty years. We met on the first day of secondary school, when the teacher put us at the same desk, and we sat there for seven years.`,
+ `These days we live in different cities, so we meet only a few times a year, but we call each other every Sunday. When we're together, we usually walk for hours and talk about everything, from work to old school stories. She's one of the most <mark>reliable</mark> people I know: calm, honest and always ready to listen without judging. She can also be very stubborn, and we've had a couple of arguments, but they never lasted long.`,
+ `I remember a period a few years ago when I was very stressed and thinking of leaving my job. Marta took a train for four hours, arrived with a bag of homemade cake and simply sat with me until I'd talked everything through. She didn't give advice; she just listened. It was exactly what I needed.`,
+ `This friendship is important to me because she has known me through all my changes and still accepts me. It's based on <mark>mutual trust</mark>, and I believe that this is what lets a friendship survive distance and time. If I ever need someone who will tell me the truth, I know that it's her.`],
+ tip:`Choose someone you can describe with specific details. The Scene says who the person is and how you met; the Details cover what you do and their character; the Moment is one act of kindness; the Reflection explains what the friendship means.`
+},
+p3:[
+{kind:`Explain`,q:`Why do some friendships last for decades, while others end quickly?`,
+ think:[`Shared values`,`Effort and communication`,`Changes in life`],
+ model:[`There are several factors.`,`Lasting friendships are usually based on shared values and honest communication, so people can disagree without breaking the bond.`,`Other friendships end because life changes: people move, marry or change careers, and nobody makes the effort to stay in touch.`,`In short, friendship needs time and attention, just like any other relationship.`]},
+{kind:`Evaluate`,q:`Is it easier to make friends as a child or as an adult?`,
+ think:[`Free time and places`,`Openness`,`Established life`],
+ model:[`It's definitely easier as a child.`,`Children spend hours in the same place every day, and they're less afraid of being rejected.`,`Adults are busy, more selective and often have fixed social circles.`,`However, adult friendships can be deeper, because they're chosen consciously rather than created by circumstances.`]},
+{kind:`Opinion`,q:`Should family always come before friends?`,
+ think:[`Loyalty and obligation`,`Quality of relationships`,`Individual situations`],
+ model:[`I don't think there's one rule.`,`Family usually deserves priority, since those people are there in a real crisis and we share a history with them.`,`But some families are difficult, and a close friend can be more supportive than a relative.`,`What matters is the quality of the relationship, not the label.`]},
+{kind:`Predict`,q:`How might technology change the way people build and keep relationships?`,
+ think:[`Constant contact`,`Online communities`,`Loss of face-to-face`],
+ model:[`I think it'll make contact easier but also shallower.`,`People can already keep in touch with anyone in the world, and online communities help isolated people find others like them.`,`The risk is that quick messages replace real conversations and shared time.`,`Those who use technology to arrange meetings, not to avoid them, will benefit most.`]}
+],
+vocab:[
+{w:`keep in touch`,pos:`verb phrase`,uk:`підтримувати зв'язок`,def:`stay in contact with someone`,eg:`We keep in touch by phone every Sunday.`},
+{w:`lose touch`,pos:`verb phrase`,uk:`втратити зв'язок`,def:`stop being in contact`,eg:`I lost touch with most of my classmates.`},
+{w:`grow apart`,pos:`phrasal verb`,uk:`віддалитися один від одного`,def:`slowly become less close`,eg:`They grew apart after she moved abroad.`},
+{w:`fall out with`,pos:`phrasal verb`,uk:`посваритися з`,def:`have an argument and stop being friendly`,eg:`He fell out with his brother over money.`},
+{w:`get on well with`,pos:`verb phrase`,uk:`добре ладнати з`,def:`have a friendly relationship with`,eg:`I get on well with my colleagues.`},
+{w:`an acquaintance`,pos:`noun`,uk:`знайомий`,def:`someone you know a little but not well`,eg:`He's just an acquaintance, not a friend.`},
+{w:`reliable`,pos:`adjective`,uk:`надійний`,def:`someone you can always depend on`,eg:`She's the most reliable person I know.`},
+{w:`mutual trust`,pos:`noun phrase`,uk:`взаємна довіра`,def:`trust in each other`,eg:`Friendship is built on mutual trust.`},
+{w:`a shoulder to cry on`,pos:`idiom`,uk:`людина, яка вислухає й підтримає`,def:`someone who listens to your problems`,eg:`She was a shoulder to cry on when I lost my job.`},
+{w:`a lifelong friend`,pos:`noun phrase`,uk:`друг на все життя`,def:`a friend for your whole life`,eg:`We became lifelong friends at school.`},
+{w:`rely on`,pos:`phrasal verb`,uk:`покладатися на`,def:`depend on`,eg:`You can always rely on him.`},
+{w:`a strong bond`,pos:`noun phrase`,uk:`міцний зв'язок`,def:`a close emotional connection`,eg:`The two sisters share a strong bond.`}
+],
+ex:[
+{kind:`gap`,tag:`Gap-fill`,title:`Complete the sentences`,instr:`Use the words in the box. Each word is used once.`,
+ bank:[`touch`,`lost`,`apart`,`out`,`well`,`acquaintance`,`reliable`,`trust`,`shoulder`,`bond`],
+ items:[
+ {q:`We keep in ___ by phone every Sunday.`,a:[`touch`],why:`<i>Keep in touch</i>.`},
+ {q:`I ___ touch with most of my classmates after school.`,a:[`lost`],why:`<i>Lose touch</i> = stop contact.`},
+ {q:`They slowly grew ___ after she moved abroad.`,a:[`apart`],why:`<i>Grow apart</i> = become distant.`},
+ {q:`He fell ___ with his brother over money.`,a:[`out`],why:`<i>Fall out with</i> = argue.`},
+ {q:`I get on very ___ with my colleagues.`,a:[`well`],why:`<i>Get on well with</i>.`},
+ {q:`He isn't really a friend, just an ___.`,a:[`acquaintance`],why:`<i>An acquaintance</i> = someone you barely know.`},
+ {q:`She's the most ___ person I know; she never lets me down.`,a:[`reliable`],why:`<i>Reliable</i> = dependable.`},
+ {q:`A friendship needs mutual ___.`,a:[`trust`],why:`<i>Mutual trust</i>.`},
+ {q:`She was a ___ to cry on when I lost my job.`,a:[`shoulder`],why:`<i>A shoulder to cry on</i>.`},
+ {q:`The sisters share a very strong ___.`,a:[`bond`],why:`<i>A strong bond</i>.`}
+ ]},
+{kind:`mcq`,tag:`Meaning`,title:`Choose the best answer`,
+ items:[
+ {q:`<b>"Fall out with someone"</b> means…`,o:[`have an argument and stop being friendly`,`meet by accident`,`fall down together`,`move far away`],a:0,why:`Quarrel.`},
+ {q:`<b>"An acquaintance"</b> is…`,o:[`a person you know only slightly`,`a best friend`,`a relative`,`a neighbour`],a:0,why:`Not a close friend.`},
+ {q:`Which sentence is correct?`,o:[`I get on well with my sister.`,`I get on well to my sister.`,`I get along well of my sister.`,`I get on good with my sister.`],a:0,why:`<i>Get on well with</i>.`},
+ {q:`<b>"A shoulder to cry on"</b> is…`,o:[`someone who listens to your troubles`,`a part of the body`,`a comfortable chair`,`a sad story`],a:0,why:`Emotional support.`},
+ {q:`<b>"Grow apart"</b> means…`,o:[`gradually become less close`,`grow at different speeds`,`stand far from each other`,`move to another country`],a:0,why:`Drift away.`},
+ {q:`Which is the best Part 1 answer to <i>"Do you have many friends or just a few close ones?"</i>`,o:[`Just a few close ones. I have many acquaintances, but only a handful of people I'd call at three in the morning. Quality matters more than quantity.`,`I have friends.`,`Friends are important.`,`A few.`],a:0,why:`Position, contrast and conclusion.`}
+ ]},
+{kind:`match`,tag:`Collocations`,title:`Match the beginnings to the endings`,instr:`Choose the word that completes each expression.`,
+ items:[
+ [`make …`,`friends`,`<i>Make friends</i> = begin new friendships.`],
+ [`have a lot in …`,`common`,`<i>Have a lot in common</i> = share interests.`],
+ [`a close-…`,`knit`,`<i>Close-knit</i> = with strong ties.`],
+ [`share a …`,`secret`,`<i>Share a secret</i> = tell something private.`],
+ [`stand by …`,`someone`,`<i>Stand by someone</i> = support them in trouble.`],
+ [`let someone …`,`down`,`<i>Let someone down</i> = disappoint them.`],
+ [`patch up a …`,`quarrel`,`<i>Patch up</i> = repair after an argument.`],
+ [`a long-distance …`,`relationship`,`<i>A long-distance relationship</i> = living in different places.`]
+ ]},
+{kind:`label`,tag:`Structure`,title:`Name each part of the answer`,instr:`Question: "Is it better to have one very close friend or a large group of friends?" The sentences are mixed up. Choose the role of each sentence.`,
+ labels:[`Opinion`,`Reason`,`Example`,`Other side`],
+ items:[
+ {s:`I'd say it's better to have a small circle of close friends.`,a:0,why:`A clear position.`},
+ {s:`With a few people, you can be completely honest and really support each other.`,a:1,why:`The reason.`},
+ {s:`When I was ill last winter, it was my two closest friends who came every day, not the big group.`,a:2,why:`A personal example.`},
+ {s:`On the other hand, a large group is more fun for parties and gives you many different points of view.`,a:3,why:`The counter-view.`}
+ ]},
+{kind:`rw`,tag:`Upgrade`,title:`Make the sentence Band 7`,instr:`Rewrite each plain sentence using a topic expression. Then compare with the model versions.`,
+ items:[
+ {q:`We stopped talking to each other after we moved to different cities.`,models:[`We lost touch after we moved.`,`We gradually lost touch after we moved.`],check:`Did you use <i>lose touch</i>?`},
+ {q:`She is someone you can always depend on.`,models:[`She is someone you can rely on.`,`She's extremely reliable.`],check:`Did you use <i>rely on</i> or <i>reliable</i>?`},
+ {q:`They had a big argument and don't speak now.`,models:[`They fell out and don't speak now.`,`They fell out over a small misunderstanding.`],check:`Did you use <i>fall out</i>?`},
+ {q:`She always listened to me when I had problems.`,models:[`She was always a shoulder to cry on.`,`She was a shoulder to cry on when I needed one.`],check:`Did you use <i>a shoulder to cry on</i>?`}
+ ]}
+]
+});
+
+window.SP=window.SP||{topics:[]};
+window.SP.topics.push({
+id:'personality',nav:'Personality & Character',icon:'🪞',hue:'crimson',
+blurb:`Describing people, character traits, introverts and extroverts, and whether we can change.`,
+p1:[
+{q:`How would you describe your personality?`,
+ ideas:[`Two or three traits`,`A small contradiction`,`How others see you`],
+ model:[`I'm fairly calm and <mark>reserved</mark> with strangers, but quite talkative with people I trust.`,`I'm also a bit of a perfectionist, which is both a strength and a weakness.`,`My friends would probably say that I'm reliable but sometimes too serious.`]},
+{q:`Are you more of an introvert or an extrovert?`,
+ ideas:[`Choose`,`Evidence`,`Exceptions`],
+ model:[`Definitely an introvert, though people are often surprised by that.`,`I can speak in front of a group, but afterwards I need an evening alone to recover.`,`Parties are fine in small doses.`]},
+{q:`What personality trait do you admire most in other people?`,
+ ideas:[`The trait`,`Why`,`Someone who has it`],
+ model:[`Kindness without any expectation of return.`,`My aunt has it: she helps everyone and never mentions it afterwards.`,`It's rarer than intelligence and much more valuable.`]},
+{q:`Is there something about your character that you would like to change?`,
+ ideas:[`One trait`,`Why`,`What you do about it`],
+ model:[`I'd like to be less impatient.`,`I tend to finish other people's sentences, which I know is irritating.`,`I'm working on it by counting to three before I answer.`]},
+{q:`Do you think people's personalities change as they get older?`,
+ ideas:[`Your view`,`What changes`,`What stays`],
+ model:[`Yes, but only partly.`,`People usually become calmer and more tolerant, but the basic temperament stays the same.`,`I can see in myself the child I used to be, only a little more polite.`]},
+{q:`What kind of people do you find it difficult to be around?`,
+ ideas:[`A type`,`Why`,`How you deal with it`],
+ model:[`People who never listen and talk only about themselves.`,`Conversations with them are exhausting, because you feel invisible.`,`I stay polite, but I keep those meetings short.`]},
+{q:`Do you think you are similar to your parents in character?`,
+ ideas:[`Similarities`,`Differences`,`How you feel about it`],
+ model:[`More than I'd like to admit.`,`I've got my father's stubbornness and my mother's love of order.`,`The longer I live, the more often I hear their words in my own mouth.`]}
+],
+p2:{
+ cue:`Describe a person you know who has an interesting personality.`,
+ say:[`who this person is and how you know him or her`,`what this person is like`,`what he or she does that shows this personality`,`and explain why you find this person interesting.`],
+ follow:`Do you think a person's character is formed more by genes or by upbringing?`,
+ model:[
+ `I'd like to describe my old English teacher, Mr Brown, who taught me for three years at secondary school. He was in his sixties, tall, with round glasses and a habit of tapping his pen on the desk when he was thinking.`,
+ `What made him special was his personality: he was <mark>easy-going</mark> but never careless, strict but never unfair. He could make a whole class laugh with a single remark, and in the next minute he'd ask a question that made everyone think. He treated us like adults, which is why we respected him. He was also surprisingly humble; if a student corrected him, he'd say "thank you, I didn't know that" and write it on the board.`,
+ `I remember one lesson when a quiet boy in the back row read out his poem, which he'd been afraid to show anyone. The room went silent. Mr Brown didn't praise him loudly; he just said, "I wish I'd written that," and the boy blushed and smiled for the rest of the day.`,
+ `I find him interesting because he combined <mark>strong-willed</mark> standards with real warmth, which is rare. He was a great example of a person who's <mark>down-to-earth</mark> yet inspiring, and I think I became a teacher partly because I wanted to be that kind of person for someone else.`],
+ tip:`Choose a person you can show through actions, not only adjectives. The Scene says who and how you know them; the Details cover character traits with examples; the Moment is one revealing scene; the Reflection says what you learned from them.`
+},
+p3:[
+{kind:`Explain`,q:`Why do people have such different personalities?`,
+ think:[`Genes and temperament`,`Upbringing and family`,`Experience and culture`],
+ model:[`It's a mixture of nature and nurture.`,`Some traits, such as shyness or energy levels, seem to be partly inherited, which is why even siblings can be very different.`,`Upbringing, culture and life experiences also shape us, for example how we handle conflict or risk.`,`In the end, no two people go through exactly the same combination of influences.`]},
+{kind:`Evaluate`,q:`Are personality tests a reliable way to understand people?`,
+ think:[`Useful for reflection`,`Over-simplification`,`Use by employers`],
+ model:[`They can be useful, but only up to a point.`,`A good test makes you think about your habits and preferences, and it gives a team a common language.`,`The problem is that people are more complex than four letters or colours, and results can change from day to day.`,`So I'd treat them as a conversation starter, not as a verdict.`]},
+{kind:`Opinion`,q:`Should employers choose employees mainly on the basis of personality or of qualifications?`,
+ think:[`Skills can be taught`,`Team fit`,`Risk of bias`],
+ model:[`I think both matter, but personality is underrated.`,`You can teach technical skills, but it's much harder to teach honesty, motivation or the ability to cooperate.`,`On the other hand, judging someone's character at a short interview is difficult and often biased.`,`The best approach is to combine tests of skills with a real conversation and a trial period.`]},
+{kind:`Predict`,q:`Will social media change the way young people develop their personalities?`,
+ think:[`Comparison and image`,`Communities and identity`,`Attention and patience`],
+ model:[`I believe it already has.`,`Constant comparison can make young people more anxious and more focused on image than on who they really are.`,`At the same time, it allows them to find communities that share their interests, which supports self-confidence.`,`The outcome will depend on how much real-life experience they have alongside the online one.`]}
+],
+vocab:[
+{w:`reserved`,pos:`adjective`,uk:`стриманий`,def:`not showing your feelings or opinions easily`,eg:`He's quite reserved with strangers.`},
+{w:`easy-going`,pos:`adjective`,uk:`поступливий, спокійний`,def:`relaxed and not easily upset`,eg:`She's an easy-going boss.`},
+{w:`outgoing`,pos:`adjective`,uk:`товариський, комунікабельний`,def:`friendly and enjoying meeting people`,eg:`He's very outgoing and makes friends everywhere.`},
+{w:`stubborn`,pos:`adjective`,uk:`впертий`,def:`refusing to change your mind`,eg:`My father is incredibly stubborn.`},
+{w:`open-minded`,pos:`adjective`,uk:`відкритий до нового`,def:`willing to consider new ideas`,eg:`A good teacher is open-minded.`},
+{w:`down-to-earth`,pos:`adjective`,uk:`приземлений, простий`,def:`practical and sensible, without pretending`,eg:`Despite his fame, he's very down-to-earth.`},
+{w:`strong-willed`,pos:`adjective`,uk:`вольовий, з сильним характером`,def:`determined to do what you want`,eg:`She's a strong-willed child.`},
+{w:`a character trait`,pos:`noun phrase`,uk:`риса характеру`,def:`a quality that is part of a person's personality`,eg:`Patience is her best character trait.`},
+{w:`a good listener`,pos:`noun phrase`,uk:`той, хто вміє слухати`,def:`someone who pays attention to others`,eg:`He's a good listener and never interrupts.`},
+{w:`tactful`,pos:`adjective`,uk:`тактовний`,def:`careful not to offend people`,eg:`She was tactful when she gave her opinion.`},
+{w:`temperament`,pos:`noun`,uk:`темперамент`,def:`the natural way a person behaves and reacts`,eg:`He has a calm temperament.`},
+{w:`a perfectionist`,pos:`noun`,uk:`перфекціоніст`,def:`someone who wants everything to be exactly right`,eg:`I'm a bit of a perfectionist.`}
+],
+ex:[
+{kind:`gap`,tag:`Gap-fill`,title:`Complete the sentences`,instr:`Use the words in the box. Each word is used once.`,
+ bank:[`reserved`,`easy-going`,`outgoing`,`stubborn`,`open-minded`,`down-to-earth`,`strong-willed`,`trait`,`listener`,`tactful`],
+ items:[
+ {q:`He's quite ___ with strangers but warm with friends.`,a:[`reserved`],why:`<i>Reserved</i> = not open at first.`},
+ {q:`She's an ___ boss who rarely gets angry.`,a:[`easy-going`],why:`<i>Easy-going</i> = relaxed.`},
+ {q:`My brother is very ___ and makes friends wherever he goes.`,a:[`outgoing`],why:`<i>Outgoing</i> = sociable.`},
+ {q:`Once he decides something, he's incredibly ___.`,a:[`stubborn`],why:`<i>Stubborn</i> = won't change his mind.`},
+ {q:`A good manager should be ___ and listen to new ideas.`,a:[`open-minded`],why:`<i>Open-minded</i>.`},
+ {q:`Although she is famous, she's very ___.`,a:[`down-to-earth`],why:`<i>Down-to-earth</i> = unpretentious.`},
+ {q:`She's a ___ child who always knows what she wants.`,a:[`strong-willed`],why:`<i>Strong-willed</i> = determined.`},
+ {q:`Patience is his best character ___.`,a:[`trait`],why:`<i>A character trait</i>.`},
+ {q:`He's a great ___ and never interrupts.`,a:[`listener`],why:`<i>A good listener</i>.`},
+ {q:`She was very ___ when she told him the bad news.`,a:[`tactful`],why:`<i>Tactful</i> = careful with feelings.`}
+ ]},
+{kind:`mcq`,tag:`Meaning`,title:`Choose the best answer`,
+ items:[
+ {q:`<b>"Down-to-earth"</b> describes a person who is…`,o:[`practical and unpretentious`,`very tall`,`always on holiday`,`sad`],a:0,why:`Natural and sensible.`},
+ {q:`<b>"Reserved"</b> means…`,o:[`not quick to show feelings`,`booked in advance`,`rude`,`very loud`],a:0,why:`Quiet and controlled.`},
+ {q:`Which sentence is correct?`,o:[`He's very good at listening to people.`,`He's very good in listen people.`,`He's very good to listening people.`,`He's very good on listening of people.`],a:0,why:`<i>Good at + -ing</i>.`},
+ {q:`<b>"Tactful"</b> means…`,o:[`careful not to hurt people's feelings`,`having a lot of tact tape`,`very strict`,`honest to the point of rudeness`],a:0,why:`Sensitive and diplomatic.`},
+ {q:`<b>"A perfectionist"</b> is someone who…`,o:[`wants everything to be exactly right`,`never makes decisions`,`likes to be perfect in sports`,`avoids work`],a:0,why:`High standards.`},
+ {q:`Which is the best Part 1 answer to <i>"Are you more of an introvert or an extrovert?"</i>`,o:[`Definitely an introvert, though people are surprised. I can speak in front of a group, but afterwards I need an evening alone to recover.`,`I am a person.`,`An introvert is quiet.`,`Both.`],a:0,why:`Position, contrast and evidence.`}
+ ]},
+{kind:`match`,tag:`Collocations`,title:`Match the beginnings to the endings`,instr:`Choose the word that completes each expression.`,
+ items:[
+ [`a sense of …`,`humour`,`<i>A sense of humour</i> = ability to enjoy jokes.`],
+ [`a short …`,`temper`,`<i>A short temper</i> = gets angry quickly.`],
+ [`have a big …`,`heart`,`<i>A big heart</i> = generous and kind.`],
+ [`a strong …`,`personality`,`<i>A strong personality</i> = a powerful presence.`],
+ [`lose your …`,`patience`,`<i>Lose your patience</i> = become annoyed.`],
+ [`a gentle …`,`nature`,`<i>A gentle nature</i> = a kind, mild character.`],
+ [`keep calm under …`,`pressure`,`<i>Keep calm under pressure</i> = stay relaxed in stress.`],
+ [`a sunny …`,`disposition`,`<i>A sunny disposition</i> = a cheerful nature.`]
+ ]},
+{kind:`label`,tag:`Structure`,title:`Name each part of the answer`,instr:`Question: "Is it possible for a person to change their character?" The sentences are mixed up. Choose the role of each sentence.`,
+ labels:[`Opinion`,`Reason`,`Example`,`Other side`],
+ items:[
+ {s:`I believe that people can change, but only in some ways.`,a:0,why:`A clear position.`},
+ {s:`Habits and attitudes can be developed with effort, even if our basic temperament remains the same.`,a:1,why:`The reason.`},
+ {s:`I used to be extremely shy, and after years of teaching, I'm now comfortable speaking in front of any audience.`,a:2,why:`A personal example.`},
+ {s:`However, changing deep traits, like a short temper, takes years and a real desire to change.`,a:3,why:`The counter-view.`}
+ ]},
+{kind:`rw`,tag:`Upgrade`,title:`Make the sentence Band 7`,instr:`Rewrite each plain sentence using a topic expression. Then compare with the model versions.`,
+ items:[
+ {q:`My grandfather never changes his mind about anything.`,models:[`My grandfather is incredibly stubborn.`,`He's too stubborn to change his mind.`],check:`Did you use <i>stubborn</i>?`},
+ {q:`She is relaxed and almost never gets upset.`,models:[`She is very easy-going.`,`She's an easy-going person.`],check:`Did you use <i>easy-going</i>?`},
+ {q:`He doesn't talk much to people he doesn't know.`,models:[`He's rather reserved with strangers.`,`He's reserved with people he doesn't know.`],check:`Did you use <i>reserved</i>?`},
+ {q:`She is famous but behaves like an ordinary person.`,models:[`She is famous but very down-to-earth.`,`Despite her fame, she's down-to-earth.`],check:`Did you use <i>down-to-earth</i>?`}
+ ]}
+]
+});
+
+window.SP=window.SP||{topics:[]};
+window.SP.topics.push({
+id:'volunteering',nav:'Volunteering & Giving Back',icon:'🌱',hue:'copper',
+blurb:`Unpaid work for others, local projects and why people give their time to the community.`,
+p1:[
+{q:`Have you ever taken part in a community project or event?`,
+ ideas:[`What it was`,`Your role`,`How it went`],
+ model:[`Yes, a spring clean-up of a local playground.`,`About thirty neighbours turned up with gloves and paint, and I was in charge of the benches.`,`It was hard work, but I was proud every time I walked past it afterwards.`]},
+{q:`Would you like to do volunteer work in the future?`,
+ ideas:[`Yes or no`,`What kind`,`What holds you back`],
+ model:[`Yes, ideally something connected with teaching.`,`I'd like to help children or adults practise a language for free.`,`The only obstacle is time, but I believe you can always <mark>make time for</mark> what matters.`]},
+{q:`Why do you think people volunteer?`,
+ ideas:[`Main reason`,`Another reason`,`Your own motive`],
+ model:[`Mostly because they want to feel useful.`,`Some also want experience, new friends or a change from their usual life.`,`In my case, I'd say it's the wish to <mark>give back</mark> something I've been given.`]},
+{q:`Did anyone in your family do volunteer work?`,
+ ideas:[`Who`,`What`,`Their attitude`],
+ model:[`My mother helped at a local food-collection point for years.`,`She never talked about it as something special; it was just part of her week.`,`I think that example influenced me more than any lecture.`]},
+{q:`What kind of causes are important to you?`,
+ ideas:[`One or two causes`,`Why`,`What you do`],
+ model:[`Education and animals.`,`Education because it changes lives long term, and animals because they can't ask for help.`,`I give a little every month and occasionally help at a shelter.`]},
+{q:`Do you think young people should be encouraged to volunteer?`,
+ ideas:[`Position`,`Benefits`,`How`],
+ model:[`Definitely.`,`They gain confidence, practical skills and a sense of responsibility.`,`It works best when it's chosen freely, not forced.`]},
+{q:`Is it better to volunteer alone or with a group?`,
+ ideas:[`Choose`,`Why`,`Your experience`],
+ model:[`With a group, at least at first.`,`It's less intimidating, and you learn from experienced people.`,`Later you can take on your own project once you know the ropes.`]}
+],
+p2:{
+ cue:`Describe a time when you took part in a community project or helped others without payment.`,
+ say:[`what the project was`,`what you did`,`who else was involved`,`and explain how you felt about taking part.`],
+ follow:`Why do some people prefer to give money rather than time?`,
+ model:[
+ `I'd like to describe a project that I joined two years ago: a weekly English conversation club for older people at a community centre in my neighbourhood. A friend who worked there asked whether I could help, and I agreed without thinking too much about it.`,
+ `Every Thursday evening, about ten people, aged between sixty and eighty, came to practise speaking. My job was to prepare simple topics, keep the conversation going and correct them only when necessary. We talked about travel, food and memories of their youth. One man brought photographs from his trips, and a lady always arrived with a plate of home-made biscuits. It was a real <mark>team effort</mark>: other volunteers organised tea and chairs, and the centre manager handled the schedule.`,
+ `I particularly remember the day when a woman who had been very silent for weeks suddenly told a long, funny story in English about her first airplane flight. Everyone applauded, and she covered her face with her hands, laughing. It was a small moment, but I felt that something important had happened.`,
+ `Taking part gave me a strong <mark>sense of fulfilment</mark>, and I'd say I received more than I gave. I became more patient and more curious about people, and I realised how valuable it is to <mark>give back</mark> to the community in a very simple way. I'm planning to start a similar group in my own town one day.`],
+ tip:`Choose a project you can describe through people. The Scene says what it was and how you joined; the Details cover your tasks and the others involved; the Moment is one human scene; the Reflection says what you gained.`
+},
+p3:[
+{kind:`Explain`,q:`Why do some people spend their free time helping others without being paid?`,
+ think:[`Personal satisfaction`,`Values and upbringing`,`Skills and social contacts`],
+ model:[`There are various motives.`,`Many feel deep satisfaction from being useful, and for some people it's a matter of values learned in childhood.`,`Others volunteer to gain experience, meet people or feel part of something larger.`,`Whatever the reason, both sides usually benefit.`]},
+{kind:`Evaluate`,q:`Does volunteering benefit the volunteer or the community more?`,
+ think:[`Help received by others`,`Personal growth`,`Long-term effects`],
+ model:[`I think the benefit is mutual, but it's often greater for volunteers than they expect.`,`The community gets practical help that it couldn't afford otherwise.`,`Volunteers, however, develop skills, confidence and friendships, and often find a sense of direction.`,`That's why I'd say it's one of the few activities where nobody loses.`]},
+{kind:`Opinion`,q:`Should schools make volunteering a required part of the curriculum?`,
+ think:[`Social responsibility`,`Voluntary vs forced`,`Practical difficulties`],
+ model:[`I think a short, organised programme would be beneficial.`,`Many students would never try it on their own, and one good experience can change their attitude for life.`,`However, if it's forced, some may do it only for the certificate, which defeats the point.`,`A compromise is to offer a wide choice of projects so that students can find something meaningful.`]},
+{kind:`Predict`,q:`Will people volunteer more or less in the future?`,
+ think:[`Busy lives`,`Online and short-term volunteering`,`Growing needs`],
+ model:[`I think the way people volunteer will change rather than the amount.`,`Long weekly commitments may become rare because lives are busy, but short projects and online help, such as translating or tutoring, will grow.`,`There'll also be more need, as populations get older and public services are stretched.`,`If organisations make it flexible, more people will join.`]}
+],
+vocab:[
+{w:`give back`,pos:`phrasal verb`,uk:`віддячити суспільству`,def:`do something good in return for what you received`,eg:`I want to give back to my community.`},
+{w:`a good cause`,pos:`noun phrase`,uk:`шляхетна справа`,def:`a purpose worth supporting`,eg:`The money goes to a good cause.`},
+{w:`selfless`,pos:`adjective`,uk:`самовідданий`,def:`caring more about others than yourself`,eg:`Her selfless work inspired many people.`},
+{w:`a grassroots project`,pos:`noun phrase`,uk:`ініціатива знизу`,def:`a project started by ordinary local people`,eg:`The library began as a grassroots project.`},
+{w:`a fundraiser`,pos:`noun`,uk:`збір коштів, благодійний захід`,def:`an event to collect money for a cause`,eg:`We organised a fundraiser for the school.`},
+{w:`civic duty`,pos:`noun phrase`,uk:`громадянський обов'язок`,def:`the responsibility of a citizen to help society`,eg:`Voting is a civic duty.`},
+{w:`a mentor`,pos:`noun`,uk:`наставник`,def:`an experienced person who advises a younger one`,eg:`She is a mentor for new students.`},
+{w:`a non-profit organisation`,pos:`noun phrase`,uk:`некомерційна організація`,def:`a group that uses its money for its cause, not for profit`,eg:`He works for a non-profit organisation.`},
+{w:`commit to`,pos:`phrasal verb`,uk:`взяти на себе зобов'язання`,def:`promise to give time or effort to something`,eg:`I can commit to two hours a week.`},
+{w:`a sense of fulfilment`,pos:`noun phrase`,uk:`відчуття задоволення, самореалізації`,def:`the satisfaction of doing something meaningful`,eg:`Helping others gives me a sense of fulfilment.`},
+{w:`altruism`,pos:`noun`,uk:`альтруїзм`,def:`caring about the welfare of other people`,eg:`Altruism is rarer than people think.`},
+{w:`a team effort`,pos:`noun phrase`,uk:`командна робота`,def:`work done by a group together`,eg:`The festival was a real team effort.`}
+],
+ex:[
+{kind:`gap`,tag:`Gap-fill`,title:`Complete the sentences`,instr:`Use the words in the box. Each word is used once.`,
+ bank:[`back`,`cause`,`selfless`,`grassroots`,`fundraiser`,`duty`,`mentor`,`non-profit`,`commit`,`fulfilment`],
+ items:[
+ {q:`I want to give ___ to the community that helped me.`,a:[`back`],why:`<i>Give back</i>.`},
+ {q:`All the money goes to a good ___.`,a:[`cause`],why:`<i>A good cause</i>.`},
+ {q:`Her ___ work inspired many young people.`,a:[`selfless`],why:`<i>Selfless</i> = thinking of others first.`},
+ {q:`The community garden began as a small ___ project.`,a:[`grassroots`],why:`<i>Grassroots</i> = started by local people.`},
+ {q:`We organised a ___ to raise money for the school.`,a:[`fundraiser`],why:`<i>A fundraiser</i> = event to collect money.`},
+ {q:`Many people see voting as a civic ___.`,a:[`duty`],why:`<i>Civic duty</i>.`},
+ {q:`She has been a ___ for new volunteers for years.`,a:[`mentor`],why:`<i>A mentor</i> = adviser.`},
+ {q:`He works for a ___ organisation that helps refugees.`,a:[`non-profit`],why:`<i>Non-profit</i> = not for profit.`},
+ {q:`I can ___ to two hours a week, but not more.`,a:[`commit`],why:`<i>Commit to</i> = promise time.`},
+ {q:`Helping others gives me a deep sense of ___.`,a:[`fulfilment`],why:`<i>A sense of fulfilment</i>.`}
+ ]},
+{kind:`mcq`,tag:`Meaning`,title:`Choose the best answer`,
+ items:[
+ {q:`<b>"A grassroots project"</b> is…`,o:[`started by ordinary local people`,`a farming project`,`a government plan`,`a new garden`],a:0,why:`Bottom-up.`},
+ {q:`<b>"Selfless"</b> means…`,o:[`putting others' needs before your own`,`without a self`,`careless`,`shy`],a:0,why:`Unselfish.`},
+ {q:`Which sentence is correct?`,o:[`I can commit to two hours a week.`,`I can commit with two hours a week.`,`I can commit two hours to week.`,`I can commit on two hours a week.`],a:0,why:`<i>Commit to</i>.`},
+ {q:`<b>"A fundraiser"</b> is…`,o:[`an event to collect money for a cause`,`a person who raises children`,`a type of bank`,`a tax`],a:0,why:`Money-raising event.`},
+ {q:`<b>"Give back"</b> means…`,o:[`do something in return for what you received`,`return a purchase`,`pay a debt`,`go back home`],a:0,why:`Contribute to society.`},
+ {q:`Which is the best Part 1 answer to <i>"Why do you think people volunteer?"</i>`,o:[`Mostly because they want to feel useful. Some also want experience or new friends, and in my case it's the wish to give back something I've been given.`,`Because they want to.`,`Volunteers help.`,`It is good.`],a:0,why:`Main reason, extra reason, personal view.`}
+ ]},
+{kind:`match`,tag:`Collocations`,title:`Match the beginnings to the endings`,instr:`Choose the word that completes each expression.`,
+ items:[
+ [`make a …`,`contribution`,`<i>Make a contribution</i> = give something useful.`],
+ [`raise …`,`money`,`<i>Raise money</i> = collect funds.`],
+ [`sign up for a …`,`shift`,`<i>Sign up for a shift</i> = register to work.`],
+ [`lend a …`,`hand`,`<i>Lend a hand</i> = help.`],
+ [`work for a good …`,`cause`,`<i>A good cause</i> = worth supporting.`],
+ [`a local …`,`initiative`,`<i>A local initiative</i> = a project by residents.`],
+ [`organise a charity …`,`auction`,`<i>A charity auction</i> = selling items to raise funds.`],
+ [`recruit new …`,`volunteers`,`<i>Recruit</i> = find and sign up people.`]
+ ]},
+{kind:`label`,tag:`Structure`,title:`Name each part of the answer`,instr:`Question: "Is it better to give money to good causes or to give your time?" The sentences are mixed up. Choose the role of each sentence.`,
+ labels:[`Opinion`,`Reason`,`Example`,`Other side`],
+ items:[
+ {s:`I think giving time is more valuable when you can afford it.`,a:0,why:`A clear position.`},
+ {s:`It builds personal contact and understanding, which money alone can't create.`,a:1,why:`The reason.`},
+ {s:`When I spent a few weekends painting a youth club, I learned more about local problems than I had from years of reading.`,a:2,why:`A personal example.`},
+ {s:`However, money is the only option for people with very little free time, and charities need it to plan.`,a:3,why:`The counter-view.`}
+ ]},
+{kind:`rw`,tag:`Upgrade`,title:`Make the sentence Band 7`,instr:`Rewrite each plain sentence using a topic expression. Then compare with the model versions.`,
+ items:[
+ {q:`I want to do something good for the place that helped me.`,models:[`I want to give back to the community.`,`I'd like to give back to the place that helped me.`],check:`Did you use <i>give back</i>?`},
+ {q:`Everyone worked together to organise the festival.`,models:[`The festival was a real team effort.`,`It was a team effort from start to finish.`],check:`Did you use <i>team effort</i>?`},
+ {q:`She always thinks about others and never about herself.`,models:[`She's completely selfless.`,`She's the most selfless person I know.`],check:`Did you use <i>selfless</i>?`},
+ {q:`Helping the children made me feel very satisfied.`,models:[`Helping the children gave me a sense of fulfilment.`,`It gave me a deep sense of fulfilment.`],check:`Did you use <i>a sense of fulfilment</i>?`}
+ ]}
+]
+});
+
 
 </script>
 <script>
