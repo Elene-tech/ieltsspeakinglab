@@ -129,6 +129,10 @@ main{padding-block:22px 70px}
 .instr{margin:0 0 12px;color:var(--ink2)}
 .bank{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px;padding:10px;background:var(--tint);border-radius:12px}
 .bank span{background:#fff;border:2px solid var(--a);color:var(--ink);border-radius:8px;padding:2px 10px;font-weight:700;font-size:15px}
+.bank .chip{background:#fff;border:2px solid var(--a);color:var(--ink);border-radius:8px;padding:6px 14px;min-height:40px;font:inherit;font-weight:700;font-size:16px;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.bank .chip:hover{background:var(--tint)}.bank .chip:active{transform:translateY(1px)}
+.bank .chip.used{opacity:.4;text-decoration:line-through}
+.in.next{box-shadow:0 0 0 3px var(--a)}
 .exbody{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr))}
 .item{background:var(--soft);border:2px solid var(--line);border-radius:12px;padding:10px 12px;min-width:0}
 .item .q{margin:0 0 8px}
@@ -573,7 +577,17 @@ KINDS.mcq=function(ex,body,upd){
 };
 KINDS.gap=function(ex,body,upd){
   var items=[];
-  if(ex.bank)body.appendChild(el('div','bank',shuffle(ex.bank).map(function(w){return '<span>'+w+'</span>'}).join('')));
+  var slots=[],active=null,chips=[];
+  function nextEmpty(){for(var k=0;k<slots.length;k++){if(slots[k].st.v===null&&!slots[k].inp.value.trim())return slots[k]}return null}
+  function mark(){slots.forEach(function(s){s.inp.classList.remove('next')});if(active&&active.st.v===null)active.inp.classList.add('next');
+    var vals=slots.map(function(s){return norm(s.inp.value)});chips.forEach(function(x){x.c.classList.toggle('used',vals.indexOf(norm(x.w))>=0)})}
+  function useChip(w){
+    var key=norm(w),i,s;
+    for(i=0;i<slots.length;i++){if(slots[i].st.v===null&&norm(slots[i].inp.value)===key){s=slots[i];s.inp.value='';s.inp.className='in';active=s;mark();return}}
+    s=(active&&active.st.v===null)?active:nextEmpty();if(!s)return;
+    s.inp.value=w;s.inp.className='in';active=nextEmpty();mark();
+  }
+  if(ex.bank){var bankEl=el('div','bank');shuffle(ex.bank).forEach(function(w){var c=el('button','chip',esc(w));c.type='button';c.setAttribute('aria-label','Insert '+w);c.onclick=function(){useChip(w)};chips.push({c:c,w:w});bankEl.appendChild(c)});body.appendChild(bankEl)}
   body.style.display='block';
   var wrap=el('div','exbody');body.appendChild(wrap);
   ex.items.forEach(function(it,i){
@@ -581,17 +595,19 @@ KINDS.gap=function(ex,body,upd){
     var inp=el('input','in');inp.type='text';inp.autocomplete='off';inp.autocapitalize='off';inp.spellcheck=false;inp.setAttribute('aria-label','Answer '+(i+1));
     inp.size=Math.min(30,Math.max(8,it.a[0].length+3));p.querySelector('.slot').replaceWith(inp);
     var fb=el('div','fb');fb.hidden=true;var st={v:null,tries:0};
+    var slot={inp:inp,st:st};slots.push(slot);inp.addEventListener('focus',function(){active=slot;mark()});inp.addEventListener('input',mark);
     function chk(){
       if(!inp.value.trim()||st.v===1||st.v===0)return;
       if(isOk(it,inp.value)){st.v=1;inp.className='in ok';fb.className='fb ok';fb.innerHTML='<b>Correct.</b> '+it.why}
       else{st.tries++;if(st.tries<2){inp.className='in bad';fb.className='fb bad';fb.innerHTML='<b>Not quite.</b> '+(it.hint||'Check the word and its form, then try once more.')}
         else{st.v=0;inp.className='in bad';fb.className='fb bad';fb.innerHTML='<b>Answer: '+esc(it.a[0])+'.</b> '+it.why}}
-      fb.hidden=false;upd();
+      fb.hidden=false;mark();upd();
     }
     inp.onkeydown=function(e){if(e.key==='Enter')chk()};
     card.appendChild(p);card.appendChild(btn('Check','sm',chk));card.appendChild(fb);wrap.appendChild(card);
-    items.push({state:function(){return st.v===2?null:st.v},check:chk,reveal:function(){if(st.v===null){inp.value=it.a[0];inp.className='in ok';fb.className='fb ok';fb.innerHTML='<b>Answer.</b> '+it.why;fb.hidden=false;st.v=2}}});
+    items.push({state:function(){return st.v===2?null:st.v},check:chk,reveal:function(){if(st.v===null){inp.value=it.a[0];inp.className='in ok';fb.className='fb ok';fb.innerHTML='<b>Answer.</b> '+it.why;fb.hidden=false;st.v=2;mark()}}});
   });
+  active=nextEmpty();mark();
   return {items:items,checkable:true,checkAll:function(){items.forEach(function(x){x.check()})}};
 };
 function selectKind(ex,body,upd,getRows){
