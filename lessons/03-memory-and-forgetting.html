@@ -1,0 +1,874 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lesson 3. Memory &amp; Forgetting | IELTS Speaking Studio</title>
+<style>
+:root{
+  --bg:#FBF7EE;--card:#fff;--ink:#26221B;--ink2:#51493B;--line:#E8DFCB;--soft:#FFFCF5;--edge:#5B5242;
+  --green:#24774B;--green2:#1A5C3A;--lime:#C5DD84;--orange:#F2A068;--gold:#F0CB66;--orange-ink:#97470F;
+  --ok:#DCF1E5;--okline:#2E8A5E;--bad:#FBE5DD;--badline:#B5573E;
+  --s1:#24774B;--s1on:#fff;--s2:#F2A068;--s2on:#26221B;--s3:#F0CB66;--s3on:#26221B;--s4:#C5DD84;--s4on:#26221B;
+  --a:#24774B;--on:#fff;--ink-a:#1A5C3A;--tint:#E3F2E8;
+  --serif:Georgia,"Times New Roman",serif;--sans:Arial,Helvetica,sans-serif;color-scheme:light}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 var(--sans);-webkit-text-size-adjust:100%}
+.wrap{max-width:1340px;margin:0 auto;padding:0 max(14px,env(safe-area-inset-left,0px))}
+h1,h2,h3,h4{font-family:var(--serif);line-height:1.2;margin:0;text-wrap:balance}
+button,input,select,textarea{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--edge);outline-offset:2px}
+[hidden]{display:none!important}
+/* masthead */
+.mast{background:linear-gradient(120deg,#24774B 0%,#1A5C3A 100%);color:#fff;position:relative;overflow:hidden;padding-top:env(safe-area-inset-top,0px)}
+.mast{border-bottom:10px solid;border-image:linear-gradient(90deg,#F2A068 0 33%,#F0CB66 33% 66%,#C5DD84 66%) 1}
+@media(min-width:1000px){.mast::before{content:"";position:absolute;right:-60px;top:-70px;width:240px;height:240px;border-radius:50%;background:var(--orange)}
+.mast::after{content:"";position:absolute;right:120px;bottom:-90px;width:170px;height:170px;border-radius:50%;background:var(--gold)}}
+.mast .wrap{position:relative;z-index:1;padding-block:22px 20px}
+.eyebrow{display:inline-block;background:var(--lime);color:var(--ink);font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;padding:3px 12px;border-radius:999px;margin:0 0 10px}
+.mast h1{font-size:clamp(30px,6vw,50px);color:#fff}
+.mast p.sub{margin:8px 0 0;max-width:46ch;font-size:16px;color:#fff}
+/* side navigation */
+.layout{max-width:1340px;margin:0 auto;padding:0 max(14px,env(safe-area-inset-left,0px)) 40px}
+.side{position:sticky;top:0;z-index:30;margin:0 -14px 14px;background:#fff;border-bottom:2px solid var(--edge)}
+.side-toggle{display:flex;align-items:center;gap:10px;width:100%;min-height:48px;padding:8px 16px;background:#fff;border:0;cursor:pointer;font-weight:700;font-size:16px;text-align:left}
+.side-toggle .tgl-ic{font-size:20px}
+.side-toggle .cur{flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.side-toggle .arr{font-size:14px;color:var(--ink2)}
+.side-box{display:none;max-height:68vh;overflow:auto;padding:6px 10px 12px;border-top:1px solid var(--line);background:#fff;box-shadow:0 12px 20px rgba(38,34,27,.15)}
+.side.open .side-box{display:block}
+.side-h{font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--ink2);margin:10px 8px 4px}
+.ti{display:flex;align-items:center;gap:10px;width:100%;min-height:44px;padding:6px 10px;border:0;border-radius:12px;background:transparent;cursor:pointer;text-align:left;font-size:15px;font-weight:700;color:var(--ink)}
+.ti .num{flex:0 0 auto;min-width:28px;height:28px;border-radius:50%;background:var(--tint);color:var(--ink-a);font-size:13px;display:inline-flex;align-items:center;justify-content:center}
+.ti .ic{font-size:18px;flex:0 0 auto}
+.ti .tn{flex:1;line-height:1.25}
+.ti:hover{background:var(--tint)}
+.ti[aria-current=true]{background:var(--a);color:var(--on)}
+.ti[aria-current=true] .num{background:#fff;color:var(--ink-a)}
+.ti[aria-current=true]:hover{background:var(--a)}
+@media(min-width:900px){
+  .layout{display:grid;grid-template-columns:276px minmax(0,1fr);gap:26px;align-items:start;padding-top:20px}
+  .side{margin:0;top:14px;border:2px solid var(--edge);border-radius:18px;max-height:calc(100vh - 28px);display:flex;flex-direction:column;overflow:hidden}
+  .side-toggle{display:none}
+  .side-box{display:block;max-height:none;overflow:auto;border:0;box-shadow:none;padding:8px 10px 12px;flex:1}
+  .side-h:first-child{margin-top:4px}
+}
+.tcard .num{font-size:13px;font-weight:700;background:var(--tint);color:var(--ink-a);min-width:28px;height:28px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;flex:0 0 auto}
+main{padding-block:22px 70px}
+/* topic header */
+.thead{background:var(--a);color:var(--on);border-radius:18px;padding:18px 22px;display:flex;gap:16px;align-items:center;margin-bottom:16px;box-shadow:0 6px 0 var(--ink-a)}
+.thead .big{font-size:44px;line-height:1}
+.thead h2{font-size:clamp(26px,5vw,38px)}
+.thead p{margin:4px 0 0;max-width:62ch}
+.sub-nav{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}
+.tab{min-height:44px;border:2.5px solid var(--edge);background:#fff;border-radius:12px;padding:6px 16px;font-weight:700;cursor:pointer}
+.tab[aria-current=true]{background:var(--ink);color:#fff}
+.tab:hover{background:var(--tint)}
+.tab[aria-current=true]:hover{background:var(--ink)}
+.stack>*+*{margin-top:16px}
+/* structure banner */
+.struct{background:#fff;border:2.5px solid var(--edge);border-radius:16px;padding:14px 16px}
+.struct h3{font-size:19px;margin-bottom:4px}
+.struct p.m{margin:0 0 10px;color:var(--ink2);font-size:15px}
+.steps{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr))}
+.step{border-radius:12px;padding:10px 12px;border:2px solid var(--edge)}
+.step b{display:block;font-family:var(--serif);font-size:19px}
+.step span{font-size:14.5px;display:block;margin-top:2px}
+.s1{background:var(--s1);color:var(--s1on)}.s2{background:var(--s2);color:var(--s2on)}.s3{background:var(--s3);color:var(--s3on)}.s4{background:var(--s4);color:var(--s4on)}
+/* question cards */
+.qcard{background:#fff;border:2.5px solid var(--a);border-radius:16px;padding:14px 16px;box-shadow:0 5px 0 var(--a)}
+.qcard .qh{display:flex;gap:12px;align-items:flex-start}
+.qn{flex:0 0 auto;width:34px;height:34px;border-radius:50%;background:var(--a);color:var(--on);font-weight:700;display:flex;align-items:center;justify-content:center}
+.qt{font-family:var(--serif);font-size:20px;line-height:1.3;margin:3px 0 0;font-weight:700}
+.tag{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;background:var(--tint);color:var(--ink-a);padding:2px 10px;border-radius:999px;margin-bottom:4px}
+.qbar{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px;align-items:center}
+.btn{min-height:44px;border-radius:10px;padding:6px 16px;font-weight:700;cursor:pointer;border:2.5px solid var(--edge);background:#fff}
+.btn:hover{background:var(--tint)}
+.btn.primary{background:var(--a);color:var(--on)}.btn.primary:hover{filter:brightness(.93);background:var(--a)}
+.btn.lime{background:var(--lime);color:var(--ink)}.btn.lime:hover{filter:brightness(.95);background:var(--lime)}
+.btn.gold{background:var(--gold);color:var(--ink)}.btn.gold:hover{filter:brightness(.95);background:var(--gold)}
+.btn.sm{min-height:44px}
+.panel{margin-top:12px;border-radius:12px;padding:12px 14px;background:var(--tint);border:2px solid var(--a)}
+.panel h4{font-size:14px;text-transform:uppercase;letter-spacing:.08em;color:var(--ink-a);margin-bottom:6px;font-family:var(--sans)}
+.panel ul{margin:0;padding-left:20px}.panel li{margin-bottom:4px}
+.model{font-family:var(--serif);font-size:17.5px;line-height:1.75}
+.seg{padding:1px 4px;border-radius:5px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.seg sup{font-family:var(--sans);font-size:10.5px;font-weight:700;margin-left:3px;letter-spacing:.04em}
+.model mark,.panel mark{background:var(--lime);color:var(--ink);padding:0 3px;border-radius:3px;font-weight:700}
+.s1 mark,.s2 mark,.s3 mark,.s4 mark{background:#fff;color:var(--ink)}
+.legend{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:8px}
+.legend span{font-size:12.5px;font-weight:700;padding:2px 10px;border-radius:999px}
+/* timer */
+.timer{display:inline-flex;align-items:center;gap:10px;background:var(--ink);color:#fff;border-radius:12px;padding:4px 6px 4px 14px}
+.timer .tm{font-variant-numeric:tabular-nums;font-weight:700;font-size:20px;min-width:62px}
+.timer .ph{font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--lime);font-weight:700}
+.timer .btn{min-height:40px;padding:2px 12px;border-color:#fff;color:var(--ink);background:#fff}.timer .btn:hover{background:var(--lime)}
+.timer.done{background:var(--orange);color:var(--ink)}
+.timer.done .ph{color:var(--ink)}
+/* cue card */
+.cue{background:#FFFDF6;border:2px solid var(--edge);border-top:12px solid var(--a);border-radius:12px;padding:18px 22px;box-shadow:6px 6px 0 var(--a)}
+.cue h3{font-size:24px;margin-bottom:8px}
+.cue p{margin:6px 0}
+.cue ul{margin:6px 0 10px;padding-left:22px}.cue li{margin-bottom:3px;font-size:17px}
+.cue .fl{font-style:italic;color:var(--ink2)}
+.fields{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
+.field{border-radius:12px;padding:10px 12px;border:2px solid var(--edge)}
+.field label{font-weight:700;display:block;margin-bottom:4px;font-family:var(--serif);font-size:17px}
+.field small{display:block;font-size:13.5px;margin-bottom:6px}
+.field textarea{width:100%;min-height:84px;border:2px solid var(--edge);border-radius:8px;padding:8px;background:#fff;color:var(--ink);resize:vertical}
+/* vocab */
+.flips{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px}
+.flip{display:flex;flex-direction:column;gap:6px;align-items:flex-start;justify-content:center;min-height:170px;padding:14px 16px;border-radius:14px;border:3px solid var(--a);background:#fff;cursor:pointer;text-align:left;box-shadow:0 5px 0 var(--a)}
+.flip[aria-pressed=true]{background:var(--tint)}
+.flip .pos{font-size:11px;letter-spacing:.1em;text-transform:uppercase;font-weight:700;background:var(--a);color:var(--on);padding:2px 9px;border-radius:999px}
+.flip .w{font-family:var(--serif);font-size:24px;font-weight:700;color:var(--ink-a);line-height:1.15}
+.flip .h{font-size:12.5px;color:var(--ink2)}
+.flip .uk{font-weight:700;font-size:16px}
+.flip .d{font-size:15px}
+.flip .e{font-family:var(--serif);font-style:italic;font-size:15.5px;color:var(--ink2)}
+/* exercises */
+.ex{background:#fff;border:2.5px solid var(--edge);border-top:10px solid var(--a);border-radius:16px;padding:16px 18px}
+.ex>h3{font-size:22px;margin:4px 0 4px}
+.instr{margin:0 0 12px;color:var(--ink2)}
+.bank{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px;padding:10px;background:var(--tint);border-radius:12px}
+.bank span{background:#fff;border:2px solid var(--a);color:var(--ink);border-radius:8px;padding:2px 10px;font-weight:700;font-size:15px}
+.exbody{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr))}
+.item{background:var(--soft);border:2px solid var(--line);border-radius:12px;padding:10px 12px;min-width:0}
+.item .q{margin:0 0 8px}
+.n{display:inline-flex;align-items:center;justify-content:center;min-width:26px;height:26px;border-radius:13px;background:var(--a);color:var(--on);font-size:13px;font-weight:700;margin-right:8px;padding:0 7px}
+.opts{display:grid;gap:8px}
+.opt{display:flex;gap:10px;align-items:flex-start;text-align:left;min-height:44px;background:#fff;border:2px solid var(--ink2);border-radius:10px;padding:8px 12px;cursor:pointer}
+.opt .l{flex:0 0 auto;width:24px;height:24px;border-radius:50%;background:var(--tint);color:var(--ink-a);font-weight:700;font-size:13px;display:flex;align-items:center;justify-content:center}
+.opt:hover:not([disabled]){background:var(--tint)}
+.opt.ok{background:var(--ok);border-color:var(--okline)}
+.opt.bad{background:var(--bad);border-color:var(--badline)}
+.opt[disabled]{cursor:default}
+.in{border:2px solid var(--ink2);border-radius:8px;padding:4px 8px;min-height:40px;background:#fff;max-width:100%}
+.in.ok{background:var(--ok);border-color:var(--okline)}.in.bad{background:var(--bad);border-color:var(--badline)}
+select.in{max-width:100%}
+.fb{margin-top:8px;padding:8px 12px;border-radius:8px;font-size:15px}
+.fb.ok{background:var(--ok)}.fb.bad{background:var(--bad)}
+.bar{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:14px;padding-top:12px;border-top:2px dashed var(--line)}
+.score{margin-left:auto;font-weight:700;color:var(--ink-a)}
+.rwbox textarea{width:100%;min-height:70px;border:2px solid var(--ink2);border-radius:8px;padding:8px;background:#fff}
+.mark2{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
+.total{position:sticky;top:64px;z-index:5;background:var(--lime);color:var(--ink);border:2.5px solid var(--edge);border-radius:12px;padding:6px 14px;font-weight:700;display:inline-block}
+.guide h3{font-size:22px;margin-bottom:8px}
+.box{background:#fff;border:2.5px solid var(--edge);border-radius:16px;padding:16px 18px}
+.box p{margin:0 0 8px}
+.cols{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
+.col{border-radius:14px;padding:12px 14px;border:2.5px solid var(--edge)}
+.col h4{font-size:18px;margin-bottom:6px}
+.col ul{margin:0;padding-left:20px}.col li{margin-bottom:4px}
+.tw{overflow-x:auto}
+table.pt{border-collapse:collapse;width:100%;min-width:520px;background:#fff}
+table.pt th,table.pt td{border:2px solid var(--edge);padding:8px 10px;text-align:left;vertical-align:top}
+table.pt th{background:var(--ink);color:#fff}
+.big-q{font-family:var(--serif);font-size:clamp(22px,4vw,30px);font-weight:700;margin:8px 0 10px}
+.tbanner{background:var(--gold);font-weight:700;text-align:center;border-radius:8px;padding:3px;margin-bottom:10px;font-size:13px}
+@media(max-width:560px){.thead{flex-direction:column;align-items:flex-start}.cue{padding:14px 14px}.model{font-size:17px}}
+
+.tmap{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr))}
+.tcard{display:flex;gap:12px;align-items:center;text-align:left;min-height:64px;padding:10px 14px;border-radius:14px;border:3px solid var(--a);background:#fff;cursor:pointer;box-shadow:0 4px 0 var(--a)}
+.tcard:hover{background:var(--tint)}
+.tcard .ic{font-size:28px;line-height:1}
+.tcard b{font-family:var(--serif);font-size:17px;line-height:1.2}
+.rnd .qbar{margin-top:8px}
+.rnd .cue{margin-top:12px}
+[data-hue=green]{--a:#24774B;--on:#fff;--ink-a:#1A5C3A;--tint:#E3F2E8}
+[data-hue=violet]{--a:#7A5BD0;--on:#fff;--ink-a:#563CA6;--tint:#EEE9FA}
+[data-hue=orange]{--a:#F2A068;--on:#26221B;--ink-a:#97470F;--tint:#FCEBDD}
+[data-hue=blue]{--a:#3F68C2;--on:#fff;--ink-a:#2C4B93;--tint:#E3ECFA}
+[data-hue=gold]{--a:#F0CB66;--on:#26221B;--ink-a:#765710;--tint:#FBF1D4}
+[data-hue=magenta]{--a:#A8467A;--on:#fff;--ink-a:#812F5B;--tint:#F6E4EE}
+[data-hue=brick]{--a:#A9593F;--on:#fff;--ink-a:#80402A;--tint:#F6E6DF}
+[data-hue=teal]{--a:#2E7F78;--on:#fff;--ink-a:#215F59;--tint:#DDEFEC}
+[data-hue=indigo]{--a:#5953B3;--on:#fff;--ink-a:#403C8C;--tint:#E8E7F6}
+[data-hue=lime]{--a:#C5DD84;--on:#26221B;--ink-a:#4B6119;--tint:#F0F6DC}
+[data-hue=sky]{--a:#86C7E8;--on:#26221B;--ink-a:#1F6891;--tint:#E4F2FA}
+[data-hue=plum]{--a:#8A4B90;--on:#fff;--ink-a:#693370;--tint:#F2E6F4}
+[data-hue=mint]{--a:#86D5B8;--on:#26221B;--ink-a:#1E664D;--tint:#E0F4EC}
+[data-hue=pink]{--a:#F0A8C8;--on:#26221B;--ink-a:#94386A;--tint:#FBE8F1}
+[data-hue=copper]{--a:#955A36;--on:#fff;--ink-a:#704324;--tint:#F5E8DB}
+[data-hue=coral]{--a:#F3A09B;--on:#26221B;--ink-a:#9E3F3A;--tint:#FCE7E5}
+[data-hue=navy]{--a:#3D5B86;--on:#fff;--ink-a:#2B4263;--tint:#E1E9F4}
+[data-hue=olive]{--a:#667F2F;--on:#fff;--ink-a:#4A5F20;--tint:#EAF1D7}
+[data-hue=peach]{--a:#F4C494;--on:#26221B;--ink-a:#8A4913;--tint:#FDEFE0}
+[data-hue=lavender]{--a:#CDC1F1;--on:#26221B;--ink-a:#58409F;--tint:#F1EDFB}
+[data-hue=crimson]{--a:#A3495D;--on:#fff;--ink-a:#7B3445;--tint:#F5E4E8}
+[data-hue=steel]{--a:#4F7090;--on:#fff;--ink-a:#38546F;--tint:#E2EBF3}
+[data-hue=sand]{--a:#DCC38E;--on:#26221B;--ink-a:#6E5518;--tint:#F8F1DF}
+[data-hue=orchid]{--a:#BE9DDB;--on:#26221B;--ink-a:#6A3F96;--tint:#F3EBF9}
+[data-hue=aqua]{--a:#7BCFD0;--on:#26221B;--ink-a:#1B6769;--tint:#DEF4F4}
+[data-hue=moss]{--a:#4F7B40;--on:#fff;--ink-a:#42663A;--tint:#E5F0DF}
+[data-hue=slate]{--a:#5A6479;--on:#fff;--ink-a:#40495B;--tint:#E4E7EE}
+
+/* vocabulary list */
+.muted{color:var(--ink2);font-size:14.5px;margin:4px 0 10px}
+.vlist{display:grid;gap:10px;grid-template-columns:repeat(auto-fill,minmax(min(100%,420px),1fr))}
+.vrow{background:#fff;border:2px solid var(--line);border-left:8px solid var(--a);border-radius:12px;padding:10px 14px}
+.vh{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:6px}
+.vn{min-width:26px;height:26px;border-radius:50%;background:var(--tint);color:var(--ink-a);font-size:12.5px;font-weight:700;display:inline-flex;align-items:center;justify-content:center}
+.vw{font-family:var(--serif);font-size:20px;font-weight:700;color:var(--ink-a);line-height:1.2}
+.vp{font-size:11px;letter-spacing:.08em;text-transform:uppercase;font-weight:700;background:var(--tint);color:var(--ink-a);padding:2px 9px;border-radius:999px}
+.vb{display:grid;gap:3px;font-size:15.5px}
+.vb i{font-style:normal;font-size:11px;font-weight:700;letter-spacing:.06em;color:var(--ink2);margin-right:6px;text-transform:uppercase}
+.vuk{font-weight:700}
+.veg{font-family:var(--serif);font-style:italic;color:var(--ink2)}
+.vlist.no-uk .vuk{display:none}
+.vlist.no-def .vdef,.vlist.no-def .veg{display:none}
+.plist{display:grid;gap:8px}
+.prow{display:flex;gap:10px;align-items:baseline;background:#fff;border:2px solid var(--line);border-left:8px solid var(--a);border-radius:12px;padding:9px 14px}
+.ptag{flex:0 0 auto;font-size:11px;letter-spacing:.08em;text-transform:uppercase;font-weight:700;background:var(--tint);color:var(--ink-a);padding:2px 9px;border-radius:999px;white-space:nowrap}
+.ptxt{font-family:var(--serif);font-size:16.5px;line-height:1.45}
+.ptxt mark{background:var(--s4);color:var(--ink);padding:0 3px;border-radius:4px}
+.bankctl{display:grid;gap:10px;grid-template-columns:1fr;margin:10px 0}
+@media(min-width:700px){.bankctl{grid-template-columns:1fr 280px}}
+.bsearch,.bsel{min-height:46px;padding:8px 14px;border:2px solid var(--edge);border-radius:12px;background:#fff;font-size:16px;width:100%}
+.bgroup{display:grid;gap:10px}
+.bhead{display:flex;align-items:center;gap:10px;background:var(--a);color:var(--on);border-radius:12px;padding:8px 14px;font-size:19px}
+.bn{min-width:28px;height:28px;border-radius:50%;background:#fff;color:var(--ink-a);font-size:13px;font-weight:700;display:inline-flex;align-items:center;justify-content:center}
+@media print{
+  .side,.mast,.bar,.sub-nav,.bankctl,.btn,.tcard,.nav,.tabs{display:none!important}
+  .layout{display:block!important;padding:0!important}
+  body{background:#fff}
+  .vrow,.prow,.bgroup{break-inside:avoid}
+}
+
+</style><style>.mast{display:none}.side{display:none}.layout{display:block;max-width:1100px;padding-top:12px}.tcard .num{display:inline-flex;min-width:30px;height:30px;align-items:center;justify-content:center;border-radius:50%;background:var(--a);color:var(--on);font-weight:700;font-size:15px;flex:0 0 auto}</style></head><body>
+<header class="mast"><div class="wrap"><span class="eyebrow">Target English</span><h1>IELTS Speaking Studio</h1><p class="sub">Unusual questions, answer formulas and Band 7+ vocabulary for the whole course.</p></div></header>
+<div class="layout">
+<aside class="side" id="side" aria-label="Topics">
+<button type="button" class="side-toggle" id="sideToggle" aria-expanded="false" aria-controls="nav"><span class="tgl-ic">☰</span><span class="cur" id="sideCur">Topics</span><span class="arr">▾</span></button>
+<nav class="side-box" id="nav"></nav>
+</aside>
+<main id="view"></main>
+</div>
+<script>
+window.SP=window.SP||{topics:[]};
+window.SP.guide={sections:[
+{html:`<h3>How to use this practice</h3>
+<p><b>For each topic:</b> Part 1 (short answers), Part 2 (long turn with cue card), Part 3 (discussion), then Vocabulary and Practice.</p>
+<p>1. Read the <b>answer formula</b> at the top of each part. The colours stay the same everywhere.<br>
+2. Answer <b>out loud</b> with the timer. Do not write the full answer first.<br>
+3. Open the <b>model answer</b> only after you speak. Compare the structure, not the exact words.<br>
+4. Learn the vocabulary cards, then do the Practice tab.<br>
+5. Do the topic again a few days later with a different question.</p>
+<p>Examiners notice memorised answers. Use the models as examples of structure and language, not as scripts.</p>`},
+{cls:'cols',html:`
+<div class="col s1"><h4>Part 1: A · R · E</h4><ul><li><b>A</b>nswer straight away</li><li><b>R</b>eason (because…)</li><li><b>E</b>xample: a small real detail</li></ul><p>2–3 sentences. 15–25 seconds.</p></div>
+<div class="col s2"><h4>Part 2: 4 steps</h4><ul><li><b>Scene</b>: what, who, when</li><li><b>Details</b>: every bullet on the card</li><li><b>Moment</b>: one real episode</li><li><b>Reflection</b>: why it matters</li></ul><p>Up to 2 minutes. About 220–280 words.</p></div>
+<div class="col s3"><h4>Part 3: O · R · E · C</h4><ul><li><b>O</b>pinion</li><li><b>R</b>eason</li><li><b>E</b>xample (general or real)</li><li><b>C</b>ounter-view (other side)</li></ul><p>30–45 seconds. Think first.</p></div>`},
+{html:`<h3>Phrase bank: sound natural, not memorised</h3>
+<div class="tw"><table class="pt"><thead><tr><th>Function</th><th>Use</th></tr></thead><tbody>
+<tr><td><b>Buying thinking time</b></td><td>That's a tricky one… / Let me think… / I've never really thought about it, but… / Off the top of my head,…</td></tr>
+<tr><td><b>Giving an opinion</b></td><td>I'd say that… / As I see it,… / If you ask me,… / I'm inclined to think…</td></tr>
+<tr><td><b>Softening</b></td><td>To some extent,… / It tends to be… / More often than not,… / For the most part,…</td></tr>
+<tr><td><b>Giving an example</b></td><td>Take… for instance. / A case in point is… / Just think of…</td></tr>
+<tr><td><b>The other side</b></td><td>That said,… / Admittedly,… / On the flip side,… / Having said that,…</td></tr>
+<tr><td><b>Speculating</b></td><td>I suspect… / It's quite likely that… / I wouldn't be surprised if… / My guess is that…</td></tr>
+<tr><td><b>Correcting yourself</b></td><td>Or rather,… / What I mean is,… / Let me put it another way: …</td></tr>
+<tr><td><b>Concluding</b></td><td>All things considered,… / So, in the end,… / Overall, I'd say…</td></tr>
+</tbody></table></div>`},
+{html:`<h3>What the examiner listens for</h3>
+<p><b>Fluency and coherence:</b> keep going, link ideas (because, which means, so, although). Pausing to think is fine; repeating the same word again and again is not.</p>
+<p><b>Lexical resource:</b> precise words and natural collocations, plus the ability to paraphrase when you forget a word.</p>
+<p><b>Grammatical range and accuracy:</b> a mix of simple and complex sentences (conditionals, relative clauses, passives), with few errors that block meaning.</p>
+<p><b>Pronunciation:</b> clear sounds, stress and intonation. Speak at a natural speed, not fast.</p>
+<p>Part 1 lasts 4–5 minutes, Part 2 about 3–4 minutes including preparation, Part 3 4–5 minutes. The whole test is 11–14 minutes.</p>`}
+]};
+
+window.SP=window.SP||{topics:[]};
+window.SP.topics.push({
+id:'memory',nav:'Memory & Forgetting',icon:'🧠',hue:'orange',
+blurb:`Smells that bring back the past, names on the tip of your tongue, and what society chooses to remember.`,
+p1:[
+{q:`What is the earliest thing you can remember?`,
+ ideas:[`Say how old you were (roughly)`,`One sensory detail: a colour, a smell, a sound`,`Are you sure it is real, or did photos and family stories help?`],
+ model:[`Probably sitting on my grandfather's shoulders at a village festival,`,`though it's quite <mark>vague</mark>, and I suspect I've pieced it together from photographs,`,`because I can only picture the colour of the balloons and the smell of fried dough, not a single face.`]},
+{q:`Which do you remember best: smells, sounds or faces?`,
+ ideas:[`Choose one and be decisive`,`Explain with a contrast: "whereas I'm hopeless with…"`,`A tiny example with a place or a person`],
+ model:[`Smells, without question.`,`A scent can bring back an entire scene, whereas I'm hopeless with faces.`,`The smell of pine and wet pavement takes me straight back to my grandmother's street in autumn, yet the face of the neighbour who lived there has completely <mark>slipped my mind</mark>.`]},
+{q:`Is there a song that instantly takes you back to a particular time?`,
+ ideas:[`Name the period: a school trip, a summer, a first job`,`How does the song make you feel?`,`What did you do when you heard it last?`],
+ model:[`Yes, one song from a school trip to the mountains.`,`As soon as it comes on, I'm sixteen again, squashed on the back seat of a bus, singing off-key.`,`I played it last month and felt so <mark>nostalgic</mark> that I phoned an old classmate, which turned into a proper <mark>trip down memory lane</mark>.`]},
+{q:`Do you keep objects just because they remind you of someone or something?`,
+ ideas:[`One object and its story`,`Why an object can say more than a photo`,`Where do you keep it?`],
+ model:[`I do. I'm quite sentimental about small things.`,`A <mark>keepsake</mark> can hold a whole story in a way a photo can't.`,`I still have a broken wristwatch that belonged to my grandfather; it hasn't worked for years, but I'd never throw it away.`]},
+{q:`Who in your family has the best memory, and what do they remember?`,
+ ideas:[`Name the person and what they are famous for remembering`,`Compare with yourself`,`How does the family use this person?`],
+ model:[`My mother, by a long way.`,`She can recall dates, names, even what people wore at weddings thirty years ago,`,`so whenever we argue about a family story, she settles it. I'm rather <mark>absent-minded</mark> by comparison and lose my keys almost daily.`]},
+{q:`Have you ever been completely sure about a memory and then discovered you were wrong?`,
+ ideas:[`A small, concrete case: an object, a conversation, a date`,`How did you find out?`,`Your reaction: embarrassed? amused?`],
+ model:[`Yes, and it was a humbling experience.`,`I was convinced I'd lent a particular book to a friend,`,`but when I finally checked my own shelf, it was there all along, covered in dust. We both laughed, though I was a little embarrassed.`]},
+{q:`If you could have a perfect memory for one thing only, what would you choose?`,
+ ideas:[`One specific choice and one reason`,`Names and faces / languages / conversations / places`,`Add a short personal story`],
+ model:[`Faces and names, definitely.`,`I meet a lot of people, and forgetting someone's name always feels slightly rude.`,`At a wedding last year I had to ask the same guest three times, and the third time it was <mark>on the tip of my tongue</mark> but simply refused to come out.`]}
+],
+p2:{
+ cue:`Describe a memory that comes back to you whenever you smell or hear something specific.`,
+ say:[`what the trigger is`,`what the memory is about`,`when it happened`,`and explain why this link is so strong for you.`],
+ follow:`Do you think smells are more powerful than photographs for remembering?`,
+ model:[
+ `I'd like to talk about a memory that returns every time I smell fresh bread and wet pavement together. It goes back to an autumn when I was about eight and spent most of my time at my grandmother's house in a small town.`,
+ `The trigger is very specific: after rain, the street outside the local bakery smelled of warm bread, and the moment I catch that combination anywhere, I'm eight again. The memory itself is simple. I'm holding a coin, walking to the bakery with my grandmother's shopping bag, terrified of dropping the money. It happened more than twenty years ago, yet the details are <mark>etched in my memory</mark>: the green door, the queue of sleepy pensioners, the little bell above the entrance.`,
+ `Last winter I was crossing a station in Vienna when I suddenly smelled exactly that, and I actually stopped walking. A man behind me bumped into my suitcase, and I just stood there, smiling like a fool. For a few seconds I could almost hear my grandmother telling me not to hurry.`,
+ `I think the link is so strong because smell is closely connected to the parts of the brain that deal with emotion, so it arrives without a story, only a feeling. I often <mark>reminisce</mark> about that autumn, and it makes me <mark>nostalgic</mark> and grateful at the same time. A photograph shows you what happened; a smell lets you stand inside it for a moment.`],
+ tip:`The Scene gives time and place in two sentences. The Details cover every bullet (trigger, memory, when, why). The Moment is a real scene, with a man bumping into a suitcase. The Reflection answers the last bullet (why the link is strong) and ends with a memorable sentence.`
+},
+p3:[
+{kind:`Opinion`,q:`Some people say that writing everything down makes our memory worse. Do you agree?`,
+ think:[`Notes, phone reminders, shopping lists`,`"Use it or lose it": does the brain work like a muscle?`,`Who benefits from writing things down: students, older people, busy workers?`],
+ model:[`To a certain extent, yes.`,`When we rely on notes and reminders for everything, we stop making the mental effort that fixes information in our heads.`,`Hardly anyone my age can recite a single phone number, whereas our parents knew dozens by heart.`,`That said, writing things down frees up our minds for more creative thinking, so I wouldn't call it a disaster.`]},
+{kind:`Evaluate`,q:`Should schools spend less time on learning facts by heart?`,
+ think:[`Memorising versus understanding`,`Where memorising is unavoidable: vocabulary, formulas, dates`,`Exams and stress`],
+ model:[`I'd say they should rebalance it rather than abandon it.`,`Pupils who simply <mark>commit</mark> facts <mark>to memory</mark> often forget them straight after the test, whereas understanding tends to last.`,`In language learning, for instance, nobody can hold a conversation without having memorised thousands of words.`,`So the real question is how to memorise, not whether to: spaced practice and using words in context beat last-minute cramming.`]},
+{kind:`Explain`,q:`Why do older people often remember their childhood better than what happened yesterday?`,
+ think:[`How often childhood stories are retold`,`Emotional intensity of early experiences`,`Everyday routine is easy to forget`],
+ model:[`I think it has a lot to do with how often those memories are revisited.`,`Childhood stories are retold at family gatherings, so they keep getting reinforced, while yesterday's routine isn't worth remembering.`,`My grandfather can describe his school playground in precise detail, yet he can't recall where he put his glasses five minutes ago.`,`Admittedly, age-related changes in memory also play a part, so it's probably a combination of both.`]},
+{kind:`Society`,q:`How important is it for a society to remember its history?`,
+ think:[`Learning from past mistakes`,`National and family identity`,`Museums, memorials, personal testimonies`,`The risk of living in the past`],
+ model:[`I'd argue it's essential.`,`A society that forgets its past is more likely to repeat its mistakes, and it also loses a sense of who it is.`,`Many countries keep museums and memorials for exactly this reason, and survivors' testimonies help young people understand events they never lived through.`,`On the other hand, dwelling on the past can keep old conflicts alive, so remembering has to go hand in hand with a willingness to move forward.`]}
+],
+vocab:[
+{w:`jog my memory`,pos:`idiom`,uk:`освіжити пам'ять`,def:`help someone remember something`,eg:`Could you jog my memory? What was the name of that café?`},
+{w:`slip my mind`,pos:`idiom`,uk:`вилетіти з голови`,def:`be forgotten without you meaning to forget`,eg:`I'm so sorry, your birthday completely slipped my mind.`},
+{w:`on the tip of my tongue`,pos:`idiom`,uk:`крутиться на язику`,def:`almost remembered, but you cannot say it yet`,eg:`Her name is on the tip of my tongue.`},
+{w:`commit to memory`,pos:`verb phrase`,uk:`запам'ятати напам'ять`,def:`learn something so well that you can remember it exactly`,eg:`Actors have to commit long scripts to memory.`},
+{w:`ring a bell`,pos:`idiom`,uk:`щось нагадувати`,def:`sound familiar, although you cannot remember exactly why`,eg:`His name rings a bell, but I can't place him.`},
+{w:`etched in my memory`,pos:`idiom`,uk:`закарбувалося в пам'яті`,def:`remembered very clearly, usually for a long time`,eg:`The sight of that sunrise is etched in my memory.`},
+{w:`a trip down memory lane`,pos:`idiom`,uk:`подорож у спогади`,def:`an enjoyable remembering of the past`,eg:`Looking through old photos was a trip down memory lane.`},
+{w:`absent-minded`,pos:`adjective`,uk:`розсіяний`,def:`forgetful because you are thinking about something else`,eg:`He's so absent-minded that he once wore two different shoes to work.`},
+{w:`reminisce`,pos:`verb`,uk:`згадувати минуле`,def:`talk or think about enjoyable times in the past`,eg:`We sat up late, reminiscing about our school days.`},
+{w:`vague`,pos:`adjective`,uk:`невиразний, туманний`,def:`not clear or detailed`,eg:`I have only a vague memory of my first day at school.`},
+{w:`nostalgic`,pos:`adjective`,uk:`ностальгійний`,def:`feeling a mixture of happiness and sadness about the past`,eg:`The old song made me nostalgic.`},
+{w:`a keepsake`,pos:`noun`,uk:`пам'ятна річ`,def:`a small object you keep to remember a person or a place`,eg:`She kept the ticket as a keepsake.`}
+],
+ex:[
+{kind:`gap`,tag:`Gap-fill`,title:`Complete the sentences`,instr:`Use the words in the box. Change the form if you need to.`,
+ bank:[`jog`,`slipped`,`tip`,`commit`,`rings`,`etched`,`memory`,`absent-minded`,`reminisce`,`vague`],
+ items:[
+ {q:`Could you ___ my memory? What was the name of that restaurant we went to?`,a:[`jog`],why:`<i>Jog someone's memory</i> = help them remember.`},
+ {q:`I'm so sorry I missed your call: it completely ___ my mind.`,a:[`slipped`],hint:`Past simple.`,why:`<i>Slip my mind</i> is for something you forgot unintentionally.`},
+ {q:`The actor's name is on the ___ of my tongue.`,a:[`tip`],why:`The fixed idiom is <i>on the tip of my tongue</i>.`},
+ {q:`Actors have to ___ their lines to memory in just a few days.`,a:[`commit`],why:`<i>Commit something to memory</i> = learn it so well you remember it exactly.`},
+ {q:`That name ___ a bell, but I can't remember where I have heard it.`,a:[`rings`],hint:`Present simple, third person.`,why:`<i>Ring a bell</i>: the name seems familiar. With <i>name</i> (it) we need <i>rings</i>.`},
+ {q:`The moment she walked in is ___ in my memory.`,a:[`etched`],why:`<i>Etched in my memory</i> = very clear and lasting.`},
+ {q:`Looking through my old school photos was a real trip down ___ lane.`,a:[`memory`],why:`The expression is <i>a trip down memory lane</i>.`},
+ {q:`My uncle is so ___ that he once put the milk in the cupboard.`,a:[`absent-minded`,`absent minded`],why:`<i>Absent-minded</i> describes a forgetful person who thinks about other things.`},
+ {q:`Grandpa loves to ___ about the good old days.`,a:[`reminisce`],why:`<i>Reminisce</i> = talk about happy memories. It is followed by <i>about</i>.`},
+ {q:`I only have a ___ memory of my first day at school.`,a:[`vague`],why:`<i>Vague</i> = unclear. The opposite is <i>vivid</i> or <i>clear</i>.`}
+ ]},
+{kind:`mcq`,tag:`Meaning`,title:`Choose the best answer`,
+ items:[
+ {q:`<b>"It slipped my mind"</b> means…`,o:[`I forgot it without meaning to.`,`I refused to think about it.`,`I suddenly remembered it.`,`I lost my temper.`],a:0,why:`<i>Slip one's mind</i> is an unintentional lapse of memory.`},
+ {q:`Someone asks: <i>"Do you know Mr Kowalski?"</i> Which reply is correct?`,o:[`His name rings a bell, but I can't remember where from.`,`His name is a bell.`,`His name jogs a bell.`,`His name rings the bell for me.`],a:0,why:`The idiom is fixed: <i>ring a bell</i>.`},
+ {q:`<b>A keepsake</b> is…`,o:[`a small object kept to remember a person or place`,`a place to keep valuable things`,`a promise you make`,`a daily habit`],a:0,why:`A keepsake is a small souvenir that has sentimental value.`},
+ {q:`Which adjective describes a memory you can hardly recall?`,o:[`vague`,`vivid`,`clear-cut`,`recurring`],a:0,why:`<i>Vague</i> = not clear. <i>Vivid</i> is the opposite.`},
+ {q:`Choose the correct preposition: <i>"I committed all the dates ___ memory."</i>`,o:[`to`,`in`,`for`,`with`],a:0,why:`The collocation is <i>commit something to memory</i>.`},
+ {q:`Which is the best Part 1 answer to <i>"Is there a song that takes you back to a particular time?"</i>`,o:[`Yes, one from a school trip. As soon as it plays I'm sixteen again, squashed on a bus seat, singing off-key.`,`Music is very important in people's lives and everybody likes music in different ways.`,`Songs are made of melody, rhythm and words, and there are many kinds of songs.`,`Maybe.`],a:0,why:`It answers, gives a reason and adds a vivid example, in about 20 words.`}
+ ]},
+{kind:`match`,tag:`Collocations`,title:`Match the beginnings to the endings`,instr:`Choose the word or phrase that completes each expression.`,
+ items:[
+ [`a fond …`,`memory`,`A <i>fond memory</i> is a happy one you like to remember.`],
+ [`know it by …`,`heart`,`<i>Know something by heart</i> = know it perfectly, without notes.`],
+ [`my mind went …`,`blank`,`<i>My mind went blank</i> = suddenly I could not think of anything.`],
+ [`lose …`,`track of time`,`<i>Lose track of time</i> = not notice how much time passes.`],
+ [`bring back …`,`memories`,`Smells and songs can <i>bring back memories</i>.`],
+ [`memories gradually …`,`fade`,`Memories <i>fade</i> with time: they become less clear.`],
+ [`rack your …`,`brains`,`<i>Rack your brains</i> = think very hard, usually to remember something.`],
+ [`keep a …`,`diary`,`People <i>keep a diary</i> so that they remember their days.`]
+ ]},
+{kind:`label`,tag:`Structure`,title:`Name each part of the answer`,instr:`Question: "Should children memorise poems at school?" The sentences are mixed up. Choose the role of each sentence.`,
+ labels:[`Opinion`,`Reason`,`Example`,`Other side`],
+ items:[
+ {s:`I think it's still valuable, as long as it isn't the only thing pupils do.`,a:0,why:`A clear, balanced position.`},
+ {s:`Learning a poem by heart trains the memory and gives children a rich store of language to draw on later.`,a:1,why:`It gives the main reason behind the opinion.`},
+ {s:`My grandmother can still recite verses she learned at the age of nine, and she quotes them in conversation all the time.`,a:2,why:`A specific, real case that supports the reason.`},
+ {s:`Admittedly, forcing pupils to memorise things they don't understand can make them hate literature, so teachers should explain the meaning first.`,a:3,why:`"Admittedly" introduces the other side before the answer finishes.`}
+ ]},
+{kind:`rw`,tag:`Upgrade`,title:`Make the sentence Band 7`,instr:`Rewrite each plain sentence using a topic expression. Then compare with the model versions.`,
+ items:[
+ {q:`I forgot her name, but I almost remembered it.`,models:[`Her name was on the tip of my tongue, but I just couldn't retrieve it.`,`Her name was on the tip of my tongue, yet it slipped my mind at the crucial moment.`],check:`Did you use an idiom instead of "almost remembered"?`},
+ {q:`I looked at old photos and remembered nice times.`,models:[`Looking at old photos was a real trip down memory lane; I felt nostalgic all evening.`,`Flicking through old photos made me nostalgic, and we ended up reminiscing for hours.`],check:`Do you have a topic idiom and a feeling adjective?`},
+ {q:`I remember my first day at school only a little.`,models:[`I only have a vague memory of my first day at school.`,`My first day at school is a bit of a blur; only a few details are etched in my memory.`],check:`Did you replace "only a little" with a precise adjective or phrase?`},
+ {q:`My dad often forgets things because he thinks about work.`,models:[`My dad is so absent-minded that he regularly leaves his keys in the fridge.`,`My dad is rather absent-minded; his mind is always on work, so things constantly slip his mind.`],check:`Did you use <i>absent-minded</i> or <i>slip one's mind</i>?`}
+ ]}
+]
+});
+
+</script>
+<script>window.LESSON={"mode": "topic", "cur": "memory", "n": 3};</script><script>
+(function(){
+'use strict';
+var S=window.SP, TEACHER=/teacher/.test(location.hash);var LS=window.LESSON||{};
+var $nav=document.getElementById('nav'),$view=document.getElementById('view');
+function el(t,c,h){var e=document.createElement(t);if(c)e.className=c;if(h!=null)e.innerHTML=h;return e}
+function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')}
+function sget(k){try{return localStorage.getItem('sp_'+k)}catch(e){return null}}
+function sset(k,v){try{localStorage.setItem('sp_'+k,v)}catch(e){}}
+function btn(txt,cls,fn){var b=el('button','btn '+(cls||''),txt);b.type='button';if(fn)b.onclick=fn;return b}
+function shuffle(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t}return a}
+var LET='ABCDEFGHIJ';
+function norm(s){return String(s==null?'':s).toLowerCase().replace(/[’‘`]/g,"'").replace(/[.,;:!?"]/g,'').replace(/\s+/g,' ').trim()}
+function isOk(it,v){var n=norm(v);return it.a.some(function(a){return norm(a)===n})}
+var timers=[];
+function clearTimers(){timers.forEach(function(t){clearInterval(t)});timers=[]}
+function fmt(s){var m=Math.floor(s/60),r=s%60;return m+':'+(r<10?'0':'')+r}
+
+/* ---- timer (phases: [{n:'Prepare',s:60},{n:'Speak',s:120}]) ---- */
+function makeTimer(phases){
+  var box=el('div','timer'),ph=el('span','ph',phases[0].n),tm=el('span','tm',fmt(phases[0].s));
+  var go=btn('Start','sm'),rs=btn('Reset','sm'),skip=null,idx=0,left=phases[0].s,id=null;
+  function stop(){if(id){clearInterval(id);id=null}}
+  function load(i){idx=i;left=phases[i].s;ph.textContent=phases[i].n;tm.textContent=fmt(left)}
+  function tick(){
+    left--;tm.textContent=fmt(left);
+    if(left<=0){
+      if(idx<phases.length-1){load(idx+1);if(skip)skip.hidden=true}
+      else{stop();box.classList.add('done');ph.textContent='Done';tm.textContent='Time!';go.textContent='Start';}
+    }
+  }
+  go.onclick=function(){
+    if(id){stop();go.textContent='Resume';return}
+    if(box.classList.contains('done')){box.classList.remove('done');load(0)}
+    id=setInterval(tick,1000);timers.push(id);go.textContent='Pause';if(skip&&idx===0)skip.hidden=false;
+  };
+  rs.onclick=function(){stop();box.classList.remove('done');load(0);go.textContent='Start';if(skip)skip.hidden=true};
+  box.appendChild(ph);box.appendChild(tm);box.appendChild(go);
+  if(phases.length>1){skip=btn('Skip prep','sm',function(){if(idx===0){load(1);skip.hidden=true}});skip.hidden=true;box.appendChild(skip)}
+  box.appendChild(rs);
+  return box;
+}
+
+/* ---- structure banner ---- */
+function banner(title,meta,steps){
+  var d=el('div','struct');d.appendChild(el('h3',null,title));d.appendChild(el('p','m',meta));
+  var g=el('div','steps');
+  steps.forEach(function(s,i){g.appendChild(el('div','step s'+(i+1),'<b>'+s[0]+'</b><span>'+s[1]+'</span>'))});
+  d.appendChild(g);return d;
+}
+function legend(names){var l=el('div','legend');names.forEach(function(n,i){l.appendChild(el('span','s'+(i+1),n))});return l}
+function segs(names,parts){
+  return parts.map(function(p,i){return '<span class="seg s'+(i+1)+'">'+p+'<sup>'+names[i]+'</sup></span>'}).join(' ');
+}
+
+/* ---- Part 1 ---- */
+var P1N=['Answer','Reason','Example'];
+function viewP1(t,box){
+  box.appendChild(banner('Part 1 formula: A · R · E','Aim for 2–3 sentences, about 15–25 seconds. Longer is not better; clear and natural is better.',[
+    ['A. Answer','Answer the question straight away. No warm-up speech.'],
+    ['R. Reason','Say why: because… / the thing is… / mainly since…'],
+    ['E. Example','One small, real detail: a person, a place, a moment.']]));
+  var sur=el('div','box');sur.appendChild(el('h3',null,'Surprise me'));
+  sur.appendChild(el('p',null,'Press the button for a random question from this topic (Part 1 or Part 3). Answer out loud.'));
+  var qq=el('div','big-q','');var tmr=null,holder=el('div');
+  var pool=t.p1.map(function(x){return {q:x.q,p:'Part 1',s:30}}).concat(t.p3.map(function(x){return {q:x.q,p:'Part 3',s:45}}));
+  sur.appendChild(btn('Random question','primary',function(){
+    var c=pool[Math.floor(Math.random()*pool.length)];
+    qq.innerHTML='<span class="tag">'+c.p+'</span><br>'+esc(c.q);holder.innerHTML='';holder.appendChild(makeTimer([{n:'Speak',s:c.s}]));
+  }));
+  sur.appendChild(qq);sur.appendChild(holder);box.appendChild(sur);
+  t.p1.forEach(function(x,i){
+    var c=el('div','qcard'),h=el('div','qh');
+    h.appendChild(el('div','qn',String(i+1)));h.appendChild(el('p','qt',esc(x.q)));c.appendChild(h);
+    var bar=el('div','qbar'),pi=el('div','panel'),pm=el('div','panel');pi.hidden=true;pm.hidden=true;
+    pi.innerHTML='<h4>Ideas if you are stuck</h4><ul>'+x.ideas.map(function(s){return '<li>'+s+'</li>'}).join('')+'</ul>';
+    pm.innerHTML='<h4>Model answer (colours = A · R · E)</h4>'; 
+    pm.appendChild(legend(P1N));pm.appendChild(el('div','model',segs(['A','R','E'],x.model)));
+    bar.appendChild(makeTimer([{n:'Speak',s:30}]));
+    var b1=btn('Ideas','',function(){pi.hidden=!pi.hidden}),b2=btn('Model answer','gold',function(){pm.hidden=!pm.hidden});
+    bar.appendChild(b1);bar.appendChild(b2);c.appendChild(bar);c.appendChild(pi);c.appendChild(pm);box.appendChild(c);
+  });
+}
+
+/* ---- Part 2 ---- */
+var P2N=['Scene','Details','Moment','Reflection'];
+function viewP2(t,box){
+  var p=t.p2;
+  box.appendChild(banner('Part 2 formula: Scene → Details → Moment → Reflection','1 minute to prepare, then speak for up to 2 minutes (about 200–280 words). Use the four boxes below for notes, not full sentences.',[
+    ['1. Scene (15 s)','What / who / where / when. Set it up in two sentences.'],
+    ['2. Details (50 s)','Cover every bullet on the card, with specific details.'],
+    ['3. Moment (30 s)','One small story or scene that makes it real.'],
+    ['4. Reflection (15 s)','Why it matters, how you feel now. Finish on this.']]));
+  var cue=el('div','cue');
+  cue.appendChild(el('h3',null,esc(p.cue)));cue.appendChild(el('p',null,'You should say:'));
+  var ul=el('ul');p.say.forEach(function(s){ul.appendChild(el('li',null,esc(s)))});cue.appendChild(ul);
+  cue.appendChild(el('p','fl','Follow-up question: '+esc(p.follow)));
+  cue.appendChild(makeTimer([{n:'Prepare',s:60},{n:'Speak',s:120}]));
+  box.appendChild(cue);
+  var f=el('div','fields'),prompts=[['Scene','Who / what / where / when?'],['Details','One keyword per bullet on the card.'],['Moment','One specific episode: what exactly happened?'],['Reflection','Why does it matter? One feeling word.']];
+  prompts.forEach(function(x,i){
+    var d=el('div','field s'+(i+1));d.appendChild(el('label',null,(i+1)+'. '+x[0]));d.appendChild(el('small',null,x[1]));
+    var ta=el('textarea');ta.setAttribute('aria-label',x[0]+' notes');var key=t.id+'_n'+i;ta.value=sget(key)||'';
+    ta.addEventListener('input',function(){sset(key,ta.value)});d.appendChild(ta);f.appendChild(d);
+  });
+  box.appendChild(f);
+  var pm=el('div','panel');pm.hidden=true;var wcnt=Math.round(p.model.join(' ').replace(/<[^>]+>/g,' ').trim().split(/\s+/).length/10)*10;pm.innerHTML='<h4>Model answer (about '+wcnt+' words)</h4>';
+  pm.appendChild(legend(P2N));
+  pm.appendChild(el('div','model',segs(P2N,p.model)));
+  if(p.tip)pm.appendChild(el('p',null,'<b>Why it works:</b> '+p.tip));
+  box.appendChild(btn('Show model answer','gold',function(){pm.hidden=!pm.hidden}));box.appendChild(pm);
+}
+
+/* ---- Part 3 ---- */
+var P3N=['Opinion','Reason','Example','Other side'];
+function viewP3(t,box){
+  box.appendChild(banner('Part 3 formula: O · R · E · C','Aim for 30–45 seconds. Think, then speak: Part 3 rewards ideas, not memorised phrases.',[
+    ['O. Opinion','Take a position. "I\'d say…", "In my view…"'],
+    ['R. Reason','The main reason behind your view.'],
+    ['E. Example','A general example or a real case (not only "me").'],
+    ['C. Counter-view','Acknowledge the other side: "That said…", "Admittedly…"']]));
+  t.p3.forEach(function(x,i){
+    var c=el('div','qcard'),h=el('div','qh');
+    h.appendChild(el('div','qn',String(i+1)));
+    var w=el('div');w.appendChild(el('span','tag',x.kind));w.appendChild(el('p','qt',esc(x.q)));h.appendChild(w);c.appendChild(h);
+    var pi=el('div','panel'),pm=el('div','panel');pi.hidden=true;pm.hidden=true;
+    pi.innerHTML='<h4>Thinking prompts</h4><ul>'+x.think.map(function(s){return '<li>'+s+'</li>'}).join('')+'</ul>';
+    pm.innerHTML='<h4>Model answer (colours = O · R · E · C)</h4>';pm.appendChild(legend(P3N));
+    pm.appendChild(el('div','model',segs(['O','R','E','C'],x.model)));
+    var bar=el('div','qbar');bar.appendChild(makeTimer([{n:'Think',s:10},{n:'Speak',s:45}]));
+    bar.appendChild(btn('Thinking prompts','',function(){pi.hidden=!pi.hidden}));
+    bar.appendChild(btn('Model answer','gold',function(){pm.hidden=!pm.hidden}));
+    c.appendChild(bar);c.appendChild(pi);c.appendChild(pm);box.appendChild(c);
+  });
+}
+
+/* ---- Vocabulary ---- */
+/* ---- Vocabulary: list view, phrases, bank ---- */
+var STARTS=['That said','However','Admittedly','On the other hand','Of course','In my view','In my experience','To be honest','Personally','In short','In the end','Looking back','At first','What struck me','What I remember','It depends','In some ways','The downside is','On the whole','Mostly because','I think','I\'d say','I believe','I suspect','I expect','I\'d guess','Probably','Definitely','Honestly'];
+function sentencesOf(txt){return String(txt).split(/(?<=[.!?])\s+(?=[A-Z"'])/).map(function(s){return s.trim()}).filter(Boolean)}
+function phraseItems(t){
+  var marks=[],starts=[],seen={};
+  function take(src,txt){
+    sentencesOf(txt).forEach(function(s){
+      if(seen[s])return;seen[s]=1;
+      if(s.indexOf('<mark>')>-1)marks.push({src:src,html:s});
+      for(var i=0;i<STARTS.length;i++){var k=STARTS[i];
+        if(s.indexOf(k)===0&&/^[,\s.]/.test(s.slice(k.length))){starts.push({src:src,key:k,html:'<b>'+k+'</b>'+s.slice(k.length)});break}}
+    });
+  }
+  t.p1.forEach(function(q){take('Part 1',q.model.join(' '))});
+  take('Part 2',t.p2.model.join(' '));
+  t.p3.forEach(function(q){take('Part 3',q.model.join(' '))});
+  return {marks:marks,starts:starts};
+}
+function vrow(v,n){
+  var r=el('div','vrow');
+  r.innerHTML='<div class="vh"><span class="vn">'+n+'</span><span class="vw">'+esc(v.w)+'</span><span class="vp">'+esc(v.pos)+'</span></div>'
+   +'<div class="vb"><div class="vuk"><i>UA</i> '+esc(v.uk)+'</div><div class="vdef"><i>EN</i> '+esc(v.def)+'</div><div class="veg"><i>e.g.</i> '+esc(v.eg)+'</div></div>';
+  return r;
+}
+function prow(p){var r=el('div','prow');r.innerHTML='<span class="ptag">'+esc(p.src)+'</span><span class="ptxt">'+p.html+'</span>';return r}
+function phrasesBlock(t,box){
+  var P=phraseItems(t);
+  if(P.marks.length){
+    var m=el('div','box');m.appendChild(el('h3',null,'Useful expressions in context'));
+    m.appendChild(el('p','muted','Sentences from the model answers with a key expression highlighted. Read them aloud and reuse the pattern with your own content.'));
+    var l=el('div','plist');P.marks.forEach(function(p){l.appendChild(prow(p))});m.appendChild(l);box.appendChild(m);
+  }
+  if(P.starts.length){
+    var s=el('div','box');s.appendChild(el('h3',null,'Phrases to borrow: openers and linkers'));
+    s.appendChild(el('p','muted','Ways to begin an answer, add the other side or round things off. They work in any topic.'));
+    var l2=el('div','plist');P.starts.forEach(function(p){l2.appendChild(prow(p))});s.appendChild(l2);box.appendChild(s);
+  }
+}
+function viewVocab(t,box){
+  var intro=el('div','box');
+  intro.innerHTML='<p><b>'+t.vocab.length+' expressions, Band 7+.</b> Study the list: meaning, translation and an example for each. To test yourself, hide the meanings and say them from memory. Use at least 4 of these in your next answer.</p>';
+  var bar=el('div','bar');
+  var list=el('div','vlist');
+  bar.appendChild(btn('Hide Ukrainian','',function(){var h=list.classList.toggle('no-uk');this.textContent=h?'Show Ukrainian':'Hide Ukrainian'}));
+  bar.appendChild(btn('Hide meanings','',function(){var h=list.classList.toggle('no-def');this.textContent=h?'Show meanings':'Hide meanings'}));
+  bar.appendChild(btn('Print','',function(){window.print()}));
+  intro.appendChild(bar);box.appendChild(intro);
+  t.vocab.forEach(function(v,i){list.appendChild(vrow(v,i+1))});
+  box.appendChild(list);
+  phrasesBlock(t,box);
+}
+function viewBank(box){
+  var st={q:'',topic:'all',mode:'words'};
+  var top=el('div','box');
+  top.appendChild(el('p',null,'<b>All vocabulary in one place.</b> Search, filter by topic, switch between the word lists and the phrases from the model answers, or print it for homework.'));
+  var ctl=el('div','bankctl');
+  var inp=el('input','bsearch');inp.type='search';inp.placeholder='Search a word, translation or phrase';inp.setAttribute('aria-label','Search');
+  var sel=el('select','bsel');sel.setAttribute('aria-label','Topic');
+  sel.appendChild(new Option('All topics','all'));
+  S.topics.forEach(function(t,i){sel.appendChild(new Option((i+1)+'. '+t.nav,t.id))});
+  ctl.appendChild(inp);ctl.appendChild(sel);top.appendChild(ctl);
+  var tabs=el('div','sub-nav');
+  var bW=el('button','tab','Words'),bP=el('button','tab','Phrases from the answers'),bPr=btn('Print','',function(){window.print()});
+  bW.type=bP.type='button';tabs.appendChild(bW);tabs.appendChild(bP);tabs.appendChild(bPr);top.appendChild(tabs);
+  var count=el('p','muted');top.appendChild(count);
+  box.appendChild(top);
+  var out=el('div','stack');box.appendChild(out);
+  function plain(h){return String(h).replace(/<[^>]+>/g,'').toLowerCase()}
+  function paint(){
+    bW.setAttribute('aria-current',st.mode==='words'?'true':'false');bP.setAttribute('aria-current',st.mode==='phrases'?'true':'false');
+    out.innerHTML='';var total=0,q=st.q.trim().toLowerCase();
+    S.topics.forEach(function(t,ti){
+      if(st.topic!=='all'&&st.topic!==t.id)return;
+      var g=el('div','bgroup');g.setAttribute('data-hue',t.hue);
+      var rows=[];
+      if(st.mode==='words'){
+        t.vocab.forEach(function(v,i){
+          if(q&&(v.w+' '+v.uk+' '+v.def+' '+v.eg).toLowerCase().indexOf(q)<0)return;
+          rows.push(vrow(v,i+1));
+        });
+      }else{
+        var P=phraseItems(t);P.marks.concat(P.starts).forEach(function(p){
+          if(q&&plain(p.html).indexOf(q)<0)return;rows.push(prow(p));
+        });
+      }
+      if(!rows.length)return;
+      total+=rows.length;
+      var h=el('h3','bhead','<span class="bn">'+(ti+1+(LS.mode==='bank'?1:0))+'</span>'+esc(t.nav));g.appendChild(h);
+      var wrap=el('div',st.mode==='words'?'vlist':'plist');rows.forEach(function(r){wrap.appendChild(r)});g.appendChild(wrap);out.appendChild(g);
+    });
+    count.textContent=total+(st.mode==='words'?' words and expressions':' phrases')+(q||st.topic!=='all'?' found':'');
+    if(!total)out.appendChild(el('div','box','Nothing found. Try a shorter word or another topic.'));
+  }
+  inp.oninput=function(){st.q=inp.value;paint()};
+  sel.onchange=function(){st.topic=sel.value;paint()};
+  bW.onclick=function(){st.mode='words';paint()};bP.onclick=function(){st.mode='phrases';paint()};
+  paint();
+}
+
+/* ---- Exercises ---- */
+var KINDS={};
+KINDS.mcq=function(ex,body,upd){
+  var items=[];
+  ex.items.forEach(function(it,i){
+    var card=el('div','item');card.appendChild(el('p','q','<span class="n">'+(i+1)+'</span>'+it.q));
+    var order=shuffle(it.o.map(function(_,k){return k})),opts=el('div','opts'),fb=el('div','fb');fb.hidden=true;var st={v:null},btns=[];
+    order.forEach(function(k,pos){
+      var b=el('button','opt','<span class="l">'+LET[pos]+'</span><span>'+it.o[k]+'</span>');b.type='button';btns.push({b:b,k:k});
+      b.onclick=function(){if(st.v!==null)return;st.v=(k===it.a)?1:0;btns.forEach(function(x){x.b.disabled=true;if(x.k===it.a)x.b.classList.add('ok')});
+        if(!st.v)b.classList.add('bad');fb.className='fb '+(st.v?'ok':'bad');fb.innerHTML='<b>'+(st.v?'Correct. ':'Not quite. ')+'</b>'+it.why;fb.hidden=false;upd()};
+      opts.appendChild(b);
+    });
+    card.appendChild(opts);card.appendChild(fb);body.appendChild(card);
+    items.push({state:function(){return st.v},reveal:function(){if(st.v===null){btns.forEach(function(x){x.b.disabled=true;if(x.k===it.a)x.b.classList.add('ok')});fb.className='fb ok';fb.innerHTML='<b>Answer. </b>'+it.why;fb.hidden=false;st.v=2}}});
+  });
+  return {items:items,checkable:false};
+};
+KINDS.gap=function(ex,body,upd){
+  var items=[];
+  if(ex.bank)body.appendChild(el('div','bank',shuffle(ex.bank).map(function(w){return '<span>'+w+'</span>'}).join('')));
+  body.style.display='block';
+  var wrap=el('div','exbody');body.appendChild(wrap);
+  ex.items.forEach(function(it,i){
+    var card=el('div','item');var p=el('p','q','<span class="n">'+(i+1)+'</span>'+esc(it.q).replace('___','<span class="slot"></span>'));
+    var inp=el('input','in');inp.type='text';inp.autocomplete='off';inp.autocapitalize='off';inp.spellcheck=false;inp.setAttribute('aria-label','Answer '+(i+1));
+    inp.size=Math.min(30,Math.max(8,it.a[0].length+3));p.querySelector('.slot').replaceWith(inp);
+    var fb=el('div','fb');fb.hidden=true;var st={v:null,tries:0};
+    function chk(){
+      if(!inp.value.trim()||st.v===1||st.v===0)return;
+      if(isOk(it,inp.value)){st.v=1;inp.className='in ok';fb.className='fb ok';fb.innerHTML='<b>Correct.</b> '+it.why}
+      else{st.tries++;if(st.tries<2){inp.className='in bad';fb.className='fb bad';fb.innerHTML='<b>Not quite.</b> '+(it.hint||'Check the word and its form, then try once more.')}
+        else{st.v=0;inp.className='in bad';fb.className='fb bad';fb.innerHTML='<b>Answer: '+esc(it.a[0])+'.</b> '+it.why}}
+      fb.hidden=false;upd();
+    }
+    inp.onkeydown=function(e){if(e.key==='Enter')chk()};
+    card.appendChild(p);card.appendChild(btn('Check','sm',chk));card.appendChild(fb);wrap.appendChild(card);
+    items.push({state:function(){return st.v===2?null:st.v},check:chk,reveal:function(){if(st.v===null){inp.value=it.a[0];inp.className='in ok';fb.className='fb ok';fb.innerHTML='<b>Answer.</b> '+it.why;fb.hidden=false;st.v=2}}});
+  });
+  return {items:items,checkable:true,checkAll:function(){items.forEach(function(x){x.check()})}};
+};
+function selectKind(ex,body,upd,getRows){
+  var items=[],tries=0,rows=getRows();
+  var opts=ex.rights?shuffle(ex.rights):null;
+  var wrap=el('div','exbody');body.style.display='block';body.appendChild(wrap);
+  rows.forEach(function(r,i){
+    var card=el('div','item');card.appendChild(el('p','q','<span class="n">'+(i+1)+'</span>'+r.q));
+    var sel=el('select','in');sel.appendChild(new Option('Choose…',''));
+    r.opts.forEach(function(o){sel.appendChild(new Option(o.t,o.v))});sel.setAttribute('aria-label','Choice '+(i+1));
+    var fb=el('div','fb');fb.hidden=true;var st={v:null};
+    card.appendChild(sel);card.appendChild(fb);wrap.appendChild(card);
+    function paint(final){
+      if(sel.value===''){if(final){st.v=0;sel.className='in bad';fb.className='fb bad';fb.innerHTML='<b>Answer: '+r.ansText+'.</b> '+r.why;fb.hidden=false}return}
+      if(sel.value===r.ans){st.v=1;sel.className='in ok';fb.className='fb ok';fb.innerHTML='<b>Correct.</b> '+r.why;fb.hidden=false}
+      else if(final){st.v=0;sel.className='in bad';fb.className='fb bad';fb.innerHTML='<b>Answer: '+r.ansText+'.</b> '+r.why;fb.hidden=false}
+      else{st.v=null;sel.className='in bad';fb.className='fb bad';fb.innerHTML='<b>Not quite.</b> Change it and press Check all again.';fb.hidden=false}
+    }
+    items.push({state:function(){return st.v===2?null:st.v},paint:paint,reveal:function(){sel.value=r.ans;sel.className='in ok';fb.className='fb ok';fb.innerHTML='<b>Answer.</b> '+r.why;fb.hidden=false;st.v=2}});
+  });
+  return {items:items,checkable:true,checkAll:function(){tries++;items.forEach(function(x){x.paint(tries>=2)});upd()}};
+}
+KINDS.match=function(ex,body,upd){
+  var rights=ex.items.map(function(x,i){return {v:String(i),t:x[1]}});
+  return selectKind(ex,body,upd,function(){
+    return ex.items.map(function(x,i){var o=shuffle(rights);return {q:'<b>'+x[0]+'</b>',opts:o,ans:String(i),ansText:esc(x[1]),why:x[2]||'These words go together.'}});
+  });
+};
+KINDS.label=function(ex,body,upd){
+  var order=shuffle(ex.items.map(function(_,i){return i}));
+    body.appendChild(legend(ex.labels));
+  return selectKind(ex,body,upd,function(){
+    var opts=ex.labels.map(function(l,i){return {v:String(i),t:l}});
+    return order.map(function(i){var it=ex.items[i];return {q:esc(it.s),opts:opts,ans:String(it.a),ansText:ex.labels[it.a],why:it.why}});
+  });
+};
+KINDS.rw=function(ex,body,upd){
+  var items=[];var wrap=el('div','exbody');body.style.display='block';body.appendChild(wrap);
+  ex.items.forEach(function(it,i){
+    var card=el('div','item rwbox');card.appendChild(el('p','q','<span class="n">'+(i+1)+'</span>'+it.q));
+    var ta=el('textarea');ta.setAttribute('aria-label','Your upgraded version '+(i+1));ta.placeholder='Write your upgraded version…';card.appendChild(ta);
+    var pm=el('div','panel');pm.hidden=true;pm.innerHTML='<h4>Model versions</h4><ul>'+it.models.map(function(m){return '<li>'+m+'</li>'}).join('')+'</ul>'+(it.check?'<p><b>Check yours:</b> '+it.check+'</p>':'');
+    var bar=el('div','mark2');bar.appendChild(btn('Show model versions','gold sm',function(){pm.hidden=false}));
+    card.appendChild(bar);card.appendChild(pm);wrap.appendChild(card);
+    items.push({state:function(){return null},reveal:function(){pm.hidden=false}});
+  });
+  return {items:items,checkable:false,selfMarked:true};
+};
+function makeEx(ex,t,onChange){
+  var box=el('section','ex');box.appendChild(el('span','tag',ex.tag));box.appendChild(el('h3',null,ex.title));
+  if(ex.instr)box.appendChild(el('p','instr',ex.instr));
+  var body=el('div','exbody k-'+ex.kind);box.appendChild(body);
+  var bar=el('div','bar'),score=el('span','score',''),api;
+  function upd(){var c=0,a=0;api.items.forEach(function(x){var s=x.state();if(s!==null){a++;if(s===1)c++}});
+    score.textContent=api.selfMarked?'':(a?'Score: '+c+' / '+api.items.length:'');box.__c=c;box.__n=api.items.length;box.__self=!!api.selfMarked;onChange()}
+  var bCheck=btn('Check all','primary',function(){api.checkAll();upd()});
+  var bTry=btn('Try again','',function(){body.innerHTML='';body.style.display='';build()});
+  var bShow=btn('Show answers','gold',function(){api.items.forEach(function(x){x.reveal()});upd()});
+  function build(){api=KINDS[ex.kind](ex,body,upd);bCheck.hidden=!api.checkable;box.__api=api;upd()}
+  bar.appendChild(bCheck);bar.appendChild(bTry);if(TEACHER)bar.appendChild(bShow);bar.appendChild(score);box.appendChild(bar);build();
+  return box;
+}
+function viewPractice(t,box){
+  var tot=el('div','total','Score: 0 / 0'),boxes=[];
+  function sum(){var c=0,n=0;boxes.forEach(function(b){if(!b.__self){c+=b.__c||0;n+=b.__n||0}});tot.textContent='Score: '+c+' / '+n+'  (rewriting tasks are self-checked)'}
+  box.appendChild(el('div','box','<p><b>Practice for this topic.</b> Gap-fill, meaning, collocations, answer structure and sentence upgrades. Each task gives feedback with a reason, not just right/wrong.</p>'));
+  box.appendChild(tot);
+  t.ex.forEach(function(ex){var b=makeEx(ex,t,sum);boxes.push(b);box.appendChild(b)});sum();
+}
+
+/* ---- Guide ---- */
+function viewStart(box){
+  var m=el('div','box');m.appendChild(el('h3',null,'All topics ('+S.topics.length+')'));
+  m.appendChild(el('p',null,'Pick a topic, or use the random card below for a quick speaking round in class.'));
+  var g=el('div','tmap');
+  S.topics.forEach(function(t,ti){
+    var b=el('button','tcard','<span class="num">'+(ti+1)+'</span><b>'+t.nav+'</b>');b.type='button';b.setAttribute('data-hue',t.hue);
+    b.onclick=function(){cur=t.id;sset('top',cur);sub='p1';sset('sub',sub);show()};g.appendChild(b);
+  });
+  m.appendChild(g);box.appendChild(m);
+  var vb=el('div','box');vb.appendChild(el('h3',null,'Vocabulary bank'));vb.appendChild(el('p',null,'All words, translations, examples and phrases from the model answers in one searchable list.'));vb.appendChild(btn('Open the vocabulary bank','primary',function(){cur='bank';sset('top',cur);show()}));box.appendChild(vb);
+  var r=el('div','box rnd');r.appendChild(el('h3',null,'Random card from any topic'));
+  r.appendChild(el('p',null,'For a quick round in class: choose a part and the page picks a topic and a question.'));
+  var out=el('div'),bar=el('div','qbar');
+  function pick(){return S.topics[Math.floor(Math.random()*S.topics.length)]}
+  function one(a){return a[Math.floor(Math.random()*a.length)]}
+  function p13(part){
+    var t=pick(),q=part==='p1'?one(t.p1):one(t.p3);out.innerHTML='';
+    out.appendChild(el('div','big-q','<span class="tag">'+(part==='p1'?'Part 1':'Part 3')+' · '+t.nav+'</span><br>'+esc(q.q)));
+    out.appendChild(makeTimer(part==='p1'?[{n:'Speak',s:30}]:[{n:'Think',s:10},{n:'Speak',s:45}]));
+  }
+  function p2(){
+    var t=pick(),c=t.p2;out.innerHTML='';
+    var cue=el('div','cue');cue.setAttribute('data-hue',t.hue);cue.appendChild(el('span','tag','Part 2 · '+t.nav));
+    cue.appendChild(el('h3',null,esc(c.cue)));cue.appendChild(el('p',null,'You should say:'));
+    var ul=el('ul');c.say.forEach(function(x){ul.appendChild(el('li',null,esc(x)))});cue.appendChild(ul);
+    cue.appendChild(makeTimer([{n:'Prepare',s:60},{n:'Speak',s:120}]));out.appendChild(cue);
+  }
+  bar.appendChild(btn('Part 1 question','primary',function(){p13('p1')}));
+  bar.appendChild(btn('Part 2 cue card','gold',function(){p2()}));
+  bar.appendChild(btn('Part 3 question','lime',function(){p13('p3')}));
+  r.appendChild(bar);r.appendChild(out);box.appendChild(r);
+}
+function viewGuide(box){
+  var g=S.guide;
+  g.sections.forEach(function(s){
+    var d=el('div',s.cls||'box guide');d.innerHTML=s.html;box.appendChild(d);
+  });
+}
+
+
+function viewIntro(box){
+  var n=S.topics.length;
+  var a=el('div','box guide');
+  a.innerHTML='<h3>About this course</h3>'+
+  '<p><b>IELTS Speaking Studio</b> is a practice course for the IELTS Speaking test. It is built around <b>'+n+' topics</b>, and every topic is one lesson. Each lesson gives you fresh, unusual questions for all three parts of the test, a cue card that makes you think, model answers with the structure marked in colour, Band 7+ vocabulary with examples, and a set of practice tasks.</p>'+
+  '<p>The course is for speaking <b>out loud</b>. There is no recording button: say your answer, then compare it with the model and notice the structure and the language.</p>';
+  box.appendChild(a);
+  var b=el('div','box guide');
+  b.innerHTML='<h3>What is inside each lesson</h3>'+
+  '<p>Every topic lesson has five tabs at the top:</p><ul>'+
+  '<li><b>Part 1.</b> Seven short questions. Each has a timer, ideas if you are stuck, and a model answer in three colours (Answer, Reason, Example). A random-question button gives you a quick round.</li>'+
+  '<li><b>Part 2.</b> A cue card with a 1-minute preparation timer and a 2-minute speaking timer, four boxes for your notes, and a model answer in four colours (Scene, Details, Moment, Reflection).</li>'+
+  '<li><b>Part 3.</b> Four discussion questions with thinking prompts and model answers in four colours (Opinion, Reason, Example, Counter-view).</li>'+
+  '<li><b>Vocabulary.</b> Twelve Band 7+ words and expressions with translation, definition and example, plus useful phrases taken from the model answers.</li>'+
+  '<li><b>Practice.</b> Five task types: gap-fill, multiple choice, matching collocations, naming the parts of an answer, and rewriting plain sentences at Band 7. Tasks check your answers and explain them.</li></ul>'+
+  '<p>The last lesson is the <b>Vocabulary bank</b>: all words and phrases from every topic in one searchable list, useful for revision.</p>';
+  box.appendChild(b);
+  var c=el('div','box guide');
+  c.innerHTML='<h3>How to work with a lesson</h3>'+
+  '<p>One lesson takes about 60 minutes. You can do it in one go or split it into two sessions.</p><ol>'+
+  '<li><b>Part 1 (10 minutes).</b> Read the A · R · E formula. Press the timer and answer three or four questions out loud. Open the model answer only after you speak.</li>'+
+  '<li><b>Part 2 (15 minutes).</b> Read the cue card, use the preparation minute to write one or two keywords in each box, then speak for up to two minutes. Compare with the model.</li>'+
+  '<li><b>Part 3 (10 minutes).</b> Think for ten seconds, then answer with Opinion, Reason, Example and Counter-view.</li>'+
+  '<li><b>Vocabulary (10 minutes).</b> Read the words with their examples. Choose five that you will use on purpose next time.</li>'+
+  '<li><b>Practice (15 minutes).</b> Do the tasks. If a task is hard, go back to the model answers and look for the expression.</li>'+
+  '<li><b>Repeat.</b> Come back to the same topic after two or three days and answer a different question from it.</li></ol>'+
+  '<p><b>Good to know.</b> The timers are only a guide. Your notes in Part 2 are saved in this browser on your device. Examiners notice memorised answers, so use the models as examples of structure and language, not as scripts.</p>';
+  box.appendChild(c);
+  S.guide.sections.slice(1).forEach(function(x){var d=el('div',x.cls||'box guide');d.innerHTML=x.html;box.appendChild(d)});
+  var t=el('div','box');
+  t.appendChild(el('h3',null,'Table of contents'));
+  t.appendChild(el('p',null,(n+2)+' lessons: this introduction, '+n+' topic lessons and the vocabulary bank.'));
+  var g=el('div','tmap');
+  function card(num,name,hue){var d=el('div','tcard','<span class="num">'+num+'</span><b>'+name+'</b>');d.setAttribute('data-hue',hue);d.style.cursor='default';g.appendChild(d)}
+  card(1,'Start here','green');
+  S.topics.forEach(function(x,i){card(i+2,x.nav,x.hue)});
+  card(n+2,'Vocabulary bank','green');
+  t.appendChild(g);box.appendChild(t);
+}
+
+/* ---- router ---- */
+var tops=[{id:'start',nav:'Start here',icon:'⭐',hue:'green'},{id:'bank',nav:'Vocabulary bank',icon:'Aa',hue:'green'}].concat(S.topics);
+var cur=LS.cur||sget('top')||'start',sub=(LS.mode?null:sget('sub'))||'p1',chips=[];
+if(!tops.some(function(x){return x.id===cur}))cur='start';
+function show(){
+  clearTimers();
+  chips.forEach(function(c){var on=c.__id===cur;c.setAttribute('aria-current',on?'true':'false');if(on){var sc=document.getElementById('sideCur');if(sc)sc.textContent=c.__label;if(c.scrollIntoView&&window.innerWidth>=900){var box=c.parentNode,top=c.offsetTop;if(top<box.scrollTop||top>box.scrollTop+box.clientHeight-60)box.scrollTop=Math.max(0,top-80)}}});
+  $view.innerHTML='';
+  var t=tops.filter(function(x){return x.id===cur})[0];
+  var wrap=el('div','stack');wrap.setAttribute('data-hue',t.hue);
+  if(TEACHER)wrap.appendChild(el('div','tbanner','Teacher mode: "Show answers" is available in the Practice tab'));
+  if(cur==='start'){
+    wrap.appendChild(el('div','thead','<div class="big">⭐</div><div><h2>'+(LS.mode==='intro'?'Lesson 1. Start here':'Start here')+'</h2><p>'+(LS.mode==='intro'?'About the course, how to work with the lessons, what is inside each lesson, and the table of contents.':'How the practice works, the three answer formulas, and a phrase bank you can use in every topic.')+'</p></div>'));
+    if(LS.mode==='intro')viewIntro(wrap);else{viewStart(wrap);viewGuide(wrap);}
+  }else if(cur==='bank'){
+    wrap.appendChild(el('div','thead','<div class="big">Aa</div><div><h2>'+(LS.n?'Lesson '+LS.n+'. ':'')+'Vocabulary bank</h2><p>Every word and expression from all topics, with translations, examples and phrases from the model answers.</p></div>'));
+    viewBank(wrap);
+  }else{
+    wrap.appendChild(el('div','thead','<div class="big">'+t.icon+'</div><div><h2>'+(LS.n?'Lesson '+LS.n+'. ':'')+t.nav+'</h2><p>'+t.blurb+'</p></div>'));
+    var sn=el('div','sub-nav');
+    [['p1','Part 1'],['p2','Part 2'],['p3','Part 3'],['vocab','Vocabulary'],['ex','Practice']].forEach(function(x){
+      var b=el('button','tab',x[1]);b.type='button';b.setAttribute('aria-current',sub===x[0]?'true':'false');
+      b.onclick=function(){sub=x[0];sset('sub',sub);show()};sn.appendChild(b);
+    });
+    wrap.appendChild(sn);
+    var box=el('div','stack');wrap.appendChild(box);
+    ({p1:viewP1,p2:viewP2,p3:viewP3,vocab:viewVocab,ex:viewPractice})[sub](t,box);
+    var next=el('div','bar');
+    var idx=tops.indexOf(t);
+    if(!LS.mode&&idx<tops.length-1)next.appendChild(btn('Next topic: '+tops[idx+1].nav+' →','lime',function(){cur=tops[idx+1].id;sset('top',cur);show()}));
+    wrap.appendChild(next);
+  }
+  $view.appendChild(wrap);window.scrollTo(0,0);
+}
+(function(){
+  var h=el('div','side-h','Topics');$nav.appendChild(h);
+  tops.forEach(function(t,i){
+    var c=el('button','ti','<span class="num">'+(i===0?'★':(i===1?'Aa':i-1))+'</span><span class="tn">'+esc(t.nav)+'</span>');
+    c.type='button';c.__id=t.id;c.__label=(i<2?'':(i-1)+'. ')+t.nav;c.setAttribute('data-hue',t.hue);
+    c.onclick=function(){cur=t.id;sset('top',cur);closeSide();show()};$nav.appendChild(c);chips.push(c);
+    if(i===1)$nav.appendChild(el('div','side-h','Speaking topics'));
+  });
+})();
+var $side=document.getElementById('side'),$tgl=document.getElementById('sideToggle');
+function closeSide(){$side.classList.remove('open');$tgl.setAttribute('aria-expanded','false')}
+$tgl.onclick=function(){var o=$side.classList.toggle('open');$tgl.setAttribute('aria-expanded',o?'true':'false')};
+show();
+})();
+
+</script>
+</body></html>
